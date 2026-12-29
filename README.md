@@ -50,4 +50,4 @@ tools/build.sh /tmp/itflow /tmp/out
 tests/run.sh /tmp/out/en /tmp/out/nl
 ```
 
-ITFlow en deze fork vallen onder de [GPL-3.0](LICENSE).
+ITFlow en deze fork vallen onder de [AGPL-3.0](LICENSE).
