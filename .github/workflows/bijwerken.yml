@@ -1,4 +1,5 @@
-# Volgt itflow-org/itflow, zet de Nederlandse teksten erin en test het. Alleen als alle tests slagen
+# Kijkt elke nacht of itflow-org/itflow een nieuwe versie heeft. Zo ja, dan komen de Nederlandse teksten
+# erin en wordt het getest. Alleen als alle tests slagen
 # komt het op de branch nl te staan, waar de ITFlow-server zijn updates vandaan haalt.
 name: Bijwerken
 
@@ -6,6 +7,11 @@ on:
   schedule:
     - cron: "23 3 * * *"
   workflow_dispatch:
+    inputs:
+      altijd:
+        description: Ook bouwen als er geen nieuwe ITFlow is
+        type: boolean
+        default: false
   push:
     branches: [vertaling]
   pull_request:
@@ -21,8 +27,36 @@ env:
   UPSTREAM: https://github.com/itflow-org/itflow
 
 jobs:
+  controleren:
+    name: Is er een nieuwe ITFlow?
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      nodig: ${{ steps.vergelijk.outputs.nodig }}
+    steps:
+      - name: Vergelijken met branch nl
+        id: vergelijk
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # Een wijziging in de vertaling wordt altijd gebouwd
+          ALTIJD: ${{ github.event_name == 'push' || github.event_name == 'pull_request' || inputs.altijd == true }}
+        run: |
+          latest=$(git ls-remote --exit-code "$UPSTREAM" refs/heads/master | cut -f1)
+          # De commit op nl noemt de ITFlow-commit waarvan hij gemaakt is
+          current=$(gh api "repos/$GITHUB_REPOSITORY/commits/nl" --jq .commit.message || true)
+          if [ "$ALTIJD" != true ] && grep -qF "$latest" <<<"$current"; then
+            echo "nodig=false" >>"$GITHUB_OUTPUT"
+            echo "Geen nieuwe ITFlow, niets te doen." | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "nodig=true" >>"$GITHUB_OUTPUT"
+          fi
+
   testen:
     name: Vertalen en testen
+    needs: controleren
+    if: needs.controleren.outputs.nodig == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:

@@ -14,7 +14,8 @@ beheerders blijven Engels.
 
 ## Hoe een update binnenkomt
 
-Elke nacht (en na elke wijziging op `vertaling`) doet de workflow [Bijwerken](.github/workflows/bijwerken.yml) het volgende:
+De workflow [Bijwerken](.github/workflows/bijwerken.yml) kijkt elke nacht of ITFlow een nieuwe versie heeft. Zo niet, dan stopt hij
+meteen. Bij een nieuwe versie, en na elke wijziging op `vertaling`, doet hij het volgende:
 
 1. De nieuwste ITFlow ophalen en de teksten erin zetten.
 2. Alles testen in een tijdelijke installatie.
