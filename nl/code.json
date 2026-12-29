@@ -1,0 +1,787 @@
+{
+    "includes/load_global_settings.php": [
+        {
+            "from": "$config_date_format = \"M j, Y\";",
+            "to": "$config_date_format = \"d-m-Y\";"
+        },
+        {
+            "from": "$config_time_format = \"g:i A\";",
+            "to": "$config_time_format = \"H:i\";"
+        }
+    ],
+    "functions/format.php": [
+        {
+            "from": "31536000 => 'year',",
+            "to": "31536000 => ['jaar', 'jaar'],",
+            "group": "timeago"
+        },
+        {
+            "from": "2592000 => 'month',",
+            "to": "2592000 => ['maand', 'maanden'],",
+            "group": "timeago"
+        },
+        {
+            "from": "604800 => 'week',",
+            "to": "604800 => ['week', 'weken'],",
+            "group": "timeago"
+        },
+        {
+            "from": "86400 => 'day',",
+            "to": "86400 => ['dag', 'dagen'],",
+            "group": "timeago"
+        },
+        {
+            "from": "3600 => 'hour',",
+            "to": "3600 => ['uur', 'uur'],",
+            "group": "timeago"
+        },
+        {
+            "from": "60 => 'minute',",
+            "to": "60 => ['minuut', 'minuten'],",
+            "group": "timeago"
+        },
+        {
+            "from": "1 => 'second'",
+            "to": "1 => ['seconde', 'seconden']",
+            "group": "timeago"
+        },
+        {
+            "from": "$timeStr = $t . ' ' . $str . ($t > 1 ? 's' : '');",
+            "to": "$timeStr = $t . ' ' . $str[$t > 1 ? 1 : 0];",
+            "group": "timeago"
+        },
+        {
+            "from": "return $isFuture ? 'in ' . $timeStr : $timeStr . ' ago';",
+            "to": "return $isFuture ? 'over ' . $timeStr : $timeStr . ' geleden';",
+            "group": "timeago"
+        },
+        {
+            "from": "'No ' . escapeHtml($thing) . ' match'",
+            "to": "'Geen ' . escapeHtml($thing) . ' gevonden'"
+        },
+        {
+            "from": "'No archived ' . escapeHtml($thing)",
+            "to": "'Geen gearchiveerde ' . escapeHtml($thing)"
+        },
+        {
+            "from": "'No ' . escapeHtml($thing) . ' yet'",
+            "to": "'Nog geen ' . escapeHtml($thing)"
+        }
+    ],
+    "functions/asset.php": [
+        {
+            "from": "' yr' . ($diff->y === 1 ? '' : 's')",
+            "to": "' jaar'"
+        },
+        {
+            "from": "' mo' . ($diff->m === 1 ? '' : 's')",
+            "to": "' mnd'"
+        },
+        {
+            "from": "'new' : $diff->d . ' days'",
+            "to": "'nieuw' : $diff->d . ' dagen'"
+        }
+    ],
+    "functions/billing_email.php": [
+        {
+            "from": "$days day\" . ($days === 1 ? '' : 's') . ' past due'",
+            "to": "$days \" . ($days === 1 ? 'dag' : 'dagen') . ' over de vervaldatum'",
+            "times": 2
+        },
+        {
+            "from": "$oldest . ' day' . ($oldest === 1 ? '' : 's') . ' past due'",
+            "to": "$oldest . ' ' . ($oldest === 1 ? 'dag' : 'dagen') . ' over de vervaldatum'"
+        },
+        {
+            "from": "$oldest day\" . ($oldest === 1 ? '' : 's')",
+            "to": "$oldest \" . ($oldest === 1 ? 'dag' : 'dagen')"
+        },
+        {
+            "from": "'d late)'",
+            "to": "' dagen te laat)'"
+        },
+        {
+            "from": "ucfirst($word) . ' by' => $by",
+            "to": "ucfirst(($accepted ? 'geaccepteerd' : 'afgewezen')) . ' door' => $by"
+        },
+        {
+            "from": "'Quote ' . ucfirst($word) . \" - {$quote['client_name']} - Quote $number\"",
+            "to": "'Offerte ' . ($accepted ? 'geaccepteerd' : 'afgewezen') . \" - {$quote['client_name']} - offerte $number\""
+        },
+        {
+            "from": "'kind' => 'Quote ' . $word,",
+            "to": "'kind' => 'Offerte ' . ($accepted ? 'geaccepteerd' : 'afgewezen'),"
+        },
+        {
+            "from": "'title' => \"{$quote['client_name']} $word $number\"",
+            "to": "'title' => \"$number is \" . ($accepted ? 'geaccepteerd' : 'afgewezen') . \" door {$quote['client_name']}\""
+        },
+        {
+            "from": "[\"{$quote['client_name']} $word quote $number $where\" .",
+            "to": "[\"{$quote['client_name']} heeft offerte $number \" . ($accepted ? 'geaccepteerd' : 'afgewezen') . ' ' . strtr($where, ['in the client portal' => 'in het klantportaal', 'from its link' => 'via de link']) ."
+        }
+    ],
+    "functions/ticket.php": [
+        {
+            "from": "' day' . ($hours === 24 ? '' : 's') : \"$hours hours\"",
+            "to": "($hours === 24 ? ' dag' : ' dagen') : \"$hours uur\"",
+            "times": 2
+        },
+        {
+            "from": "$email['summary'] = $summary + ['Priority' => (string) $row['ticket_priority']]",
+            "to": "$email['summary'] = $summary + ['Priority' => strtr((string) $row['ticket_priority'], ['Low' => 'Laag', 'Medium' => 'Normaal', 'High' => 'Hoog', 'Urgent' => 'Dringend'])]"
+        },
+        {
+            "from": "'Subject' => (string) $ticket['ticket_subject'], 'Priority' => (string) $ticket['ticket_priority']",
+            "to": "'Subject' => (string) $ticket['ticket_subject'], 'Priority' => strtr((string) $ticket['ticket_priority'], ['Low' => 'Laag', 'Medium' => 'Normaal', 'High' => 'Hoog', 'Urgent' => 'Dringend'])"
+        },
+        {
+            "from": "$email['kind'] = ucfirst($track) . ($breached ? ' SLA missed' : ' SLA at risk');",
+            "to": "$email['kind'] = ($track === 'resolution' ? 'SLA oplossing' : 'SLA reactie') . ($breached ? ' gemist' : ' in gevaar');"
+        },
+        {
+            "from": "ucfirst($track) . ' due' => $due",
+            "to": "'Uiterlijk' => $due"
+        },
+        {
+            "from": "\"The $track due on $reference by $due was missed.\"",
+            "to": "'De ' . ($track === 'resolution' ? 'oplossing' : 'reactie') . \" op $reference van uiterlijk $due is niet gehaald.\""
+        },
+        {
+            "from": "\"$reference is close to its $track SLA - it is due by $due.\"",
+            "to": "\"$reference nadert de SLA voor \" . ($track === 'resolution' ? 'oplossing' : 'reactie') . \" - uiterlijk $due.\""
+        },
+        {
+            "from": "($count === 1 ? 'this recurring ticket' : 'these recurring tickets') . \" to you - the tickets \" . ($count === 1 ? 'it raises' : 'they raise') . \" will be yours.\"",
+            "to": "($count === 1 ? 'dit terugkerende ticket' : 'deze terugkerende tickets') . ' aan u toegewezen - ook de tickets die eruit volgen zijn voor u.'"
+        },
+        {
+            "from": "[\"$by assigned \" .",
+            "to": "[\"$by heeft \" ."
+        },
+        {
+            "from": "(!empty($row['client_name']) ? ' for ' . $row['client_name'] : '') . \", so you will get its updates.",
+            "to": "(!empty($row['client_name']) ? ' van ' . $row['client_name'] : '') . \", so you will get its updates."
+        }
+    ],
+    "client/ticket.php": [
+        {
+            "from": "<dt>Priority</dt><dd><?= escapeHtml($ticket['ticket_priority']) ?>",
+            "to": "<dt>Priority</dt><dd><?= escapeHtml(strtr((string) $ticket['ticket_priority'], ['Low' => 'Laag', 'Medium' => 'Normaal', 'High' => 'Hoog', 'Urgent' => 'Dringend'])) ?>"
+        },
+        {
+            "from": "=== $session_contact_id ? 'you' : escapeHtml($requester)",
+            "to": "=== $session_contact_id ? 'u' : escapeHtml($requester)"
+        }
+    ],
+    "guest/guest_view_ticket.php": [
+        {
+            "from": "<dt>Priority</dt><dd><?= escapeHtml($ticket['ticket_priority']) ?>",
+            "to": "<dt>Priority</dt><dd><?= escapeHtml(strtr((string) $ticket['ticket_priority'], ['Low' => 'Laag', 'Medium' => 'Normaal', 'High' => 'Hoog', 'Urgent' => 'Dringend'])) ?>"
+        },
+        {
+            "from": "This ticket is marked <?= escapeHtml($ticket['ticket_priority']) ?>",
+            "to": "This ticket is marked <?= escapeHtml(strtr((string) $ticket['ticket_priority'], ['Low' => 'Laag', 'Medium' => 'Normaal', 'High' => 'Hoog', 'Urgent' => 'Dringend'])) ?>"
+        }
+    ],
+    "guest/guest_approve_ticket_task.php": [
+        {
+            "from": "escapeHtml($task_row['ticket_priority'])",
+            "to": "escapeHtml(strtr((string) $task_row['ticket_priority'], ['Low' => 'Laag', 'Medium' => 'Normaal', 'High' => 'Hoog', 'Urgent' => 'Dringend']))"
+        }
+    ],
+    "client/functions.php": [
+        {
+            "from": "' ' . (-$days === 1 ? 'day' : 'days') . ' overdue'",
+            "to": "' ' . (-$days === 1 ? 'dag' : 'dagen') . ' te laat'"
+        },
+        {
+            "from": "\"Due in $days \" . ($days === 1 ? 'day' : 'days')",
+            "to": "\"Vervalt over $days \" . ($days === 1 ? 'dag' : 'dagen')"
+        },
+        {
+            "from": "function portalStateBadge(array $state) {",
+            "to": "function portalWords($text) {\n    return strtr((string) $text, ['Renews today' => 'Verlengt vandaag', 'Renews tomorrow' => 'Verlengt morgen', 'Renews in ' => 'Verlengt over ', 'Renews ' => 'Verlengt ',\n        'Auto-renews ' => 'Verlengt automatisch ', 'Renews itself, expires ' => 'Verlengt automatisch, verloopt ', ' - it should have renewed by now' => ' - had al verlengd moeten zijn', 'Expires ' => 'Verloopt ', 'Expires today' => 'Verloopt vandaag', 'Expires tomorrow' => 'Verloopt morgen', 'Expires in ' => 'Verloopt over ', 'Expired yesterday' => 'Gisteren verlopen',\n        'Expired ' => 'Verlopen: ', 'Until ' => 'Tot ', ' days left' => ' dagen over', ' day left' => ' dag over', ' days ago' => ' dagen geleden', ' days' => ' dagen', ' day' => ' dag',\n        'seats in use' => 'plaatsen in gebruik', 'in use, no seat limit' => 'in gebruik, geen limiet', 'in use' => 'in gebruik',\n        'Fully managed' => 'Volledig beheer', 'Co-managed' => 'Gedeeld beheer', 'Block hours' => 'Strippenkaart', 'Time and materials' => 'Op nacalculatie', 'Break/fix' => 'Per storing', 'Other' => 'Overig']);\n}\n\n/** A badge from a state - label, icon and class. */\nfunction portalStateBadge(array $state) {",
+            "group": "portalwords"
+        },
+        {
+            "from": "'label' => $renewal['text'], 'icon' => 'fa-hourglass-half'",
+            "to": "'label' => portalWords($renewal['text']), 'icon' => 'fa-hourglass-half'",
+            "group": "portalwords"
+        },
+        {
+            "from": "$active_label : $renewal['text']",
+            "to": "$active_label : portalWords($renewal['text'])",
+            "group": "portalwords"
+        }
+    ],
+    "client/quote.php": [
+        {
+            "from": "' - ' . $days_left . ' day' . ($days_left === 1 ? '' : 's') . ' left'",
+            "to": "' - nog ' . $days_left . ' ' . ($days_left === 1 ? 'dag' : 'dagen')"
+        }
+    ],
+    "guest/guest_view_quote.php": [
+        {
+            "from": "' - ' . $days_left . ' day' . ($days_left === 1 ? '' : 's') . ' left'",
+            "to": "' - nog ' . $days_left . ' ' . ($days_left === 1 ? 'dag' : 'dagen')"
+        }
+    ],
+    "client/profile.php": [
+        {
+            "from": "<?= $remembered ?> browser<?= $remembered === 1 ? ' skips' : 's skip' ?> the code for <?= intval($config_login_remember_me_expire) ?> day<?= intval($config_login_remember_me_expire) === 1 ? '' : 's' ?> after signing in",
+            "to": "<?= $remembered ?> <?= $remembered === 1 ? 'browser slaat' : 'browsers slaan' ?> de code <?= intval($config_login_remember_me_expire) ?> <?= intval($config_login_remember_me_expire) === 1 ? 'dag' : 'dagen' ?> over na het inloggen"
+        }
+    ],
+    "client/recurring_invoice.php": [
+        {
+            "from": "<?= count($past_due['numbers']) === 1 ? 'is' : 'are' ?> past due, and autopay only charges invoices on their due date.",
+            "to": "<?= count($past_due['numbers']) === 1 ? 'is' : 'zijn' ?> over de vervaldatum, en automatisch betalen werkt alleen op de vervaldatum."
+        }
+    ],
+    "client/saved_payment_methods.php": [
+        {
+            "from": "<?= count($past_due['numbers']) === 1 ? 'is' : 'are' ?> past due, and autopay only charges invoices on their due date.",
+            "to": "<?= count($past_due['numbers']) === 1 ? 'is' : 'zijn' ?> over de vervaldatum, en automatisch betalen werkt alleen op de vervaldatum."
+        }
+    ],
+    "functions/portal_invite.php": [
+        {
+            "from": "$days . ' more day' . ($days === 1 ? '' : 's')",
+            "to": "$days . ' ' . ($days === 1 ? 'dag' : 'dagen')"
+        }
+    ],
+    "login.php": [
+        {
+            "from": "$config_login_remember_me_expire === 1 ? '' : 's'",
+            "to": "$config_login_remember_me_expire === 1 ? '' : 'en'"
+        }
+    ],
+    "js/portal.js": [
+        {
+            "from": "'Tick an invoice to pay'",
+            "to": "'Vink een factuur aan om te betalen'"
+        },
+        {
+            "from": "'Pay up to ' + max + ' invoices at a time'",
+            "to": "'Betaal maximaal ' + max + ' facturen tegelijk'"
+        },
+        {
+            "from": "'Continue to Pay ' : 'Pay '",
+            "to": "'Verder naar betalen ' : 'Betaal '"
+        }
+    ],
+    "js/portal_stripe.js": [
+        {
+            "from": "Something went wrong taking the payment - nothing has been charged. Try again.",
+            "to": "Er ging iets mis met de betaling - er is niets afgeschreven. Probeer het opnieuw."
+        }
+    ],
+    "js/guest_share.js": [
+        {
+            "from": "'Something went wrong - try again in a moment.'",
+            "to": "'Er ging iets mis - probeer het zo opnieuw.'"
+        },
+        {
+            "from": "'It may have expired, been used up or been turned off.'",
+            "to": "'De link is misschien verlopen, opgebruikt of uitgezet.'"
+        },
+        {
+            "from": "One moment...'",
+            "to": "Een moment...'"
+        },
+        {
+            "from": "'Copied!'",
+            "to": "'Gekopieerd!'"
+        },
+        {
+            "from": "'Copy it by hand'",
+            "to": "'Kopieer het zelf'"
+        },
+        {
+            "from": "'Download the PDF'",
+            "to": "'PDF downloaden'"
+        },
+        {
+            "from": "? 'Download' :",
+            "to": "? 'Downloaden' :"
+        },
+        {
+            "from": "'Open the document' : 'Reveal'",
+            "to": "'Document openen' : 'Tonen'"
+        },
+        {
+            "from": "'The file could not be downloaded.'",
+            "to": "'Het bestand kon niet worden gedownload.'"
+        },
+        {
+            "from": "? 'Ended' :",
+            "to": "? 'Afgelopen' :"
+        },
+        {
+            "from": "'Fill in the username, the password, or both.'",
+            "to": "'Vul de gebruikersnaam, het wachtwoord of beide in.'"
+        },
+        {
+            "from": "'The link is not complete - copy the whole of it from the email, including everything after the #.'",
+            "to": "'De link is niet volledig - kopieer hem helemaal uit de mail, ook alles na de #.'"
+        },
+        {
+            "from": "'Could not reach the server - check your connection and try again.'",
+            "to": "'De server is niet bereikbaar - controleer uw verbinding en probeer het opnieuw.'",
+            "times": 2
+        }
+    ],
+    "js/guest_autopay_stripe.js": [
+        {
+            "from": "'Tick the box to agree to autopay first'",
+            "to": "'Vink eerst aan dat u akkoord gaat met automatisch betalen'"
+        },
+        {
+            "from": "\"The card form couldn't start - try again in a minute, or get in touch.\"",
+            "to": "\"Het kaartformulier kon niet starten - probeer het zo opnieuw, of neem contact op.\""
+        }
+    ],
+    "js/guest_pay_invoice_stripe.js": [
+        {
+            "from": "\"Paying online is not available just now.\"",
+            "to": "\"Online betalen is nu niet beschikbaar.\""
+        },
+        {
+            "from": "\"An unexpected error occurred.\"",
+            "to": "\"Er is een onverwachte fout opgetreden.\""
+        },
+        {
+            "from": "\"Payment succeeded!\"",
+            "to": "\"Betaling gelukt!\""
+        },
+        {
+            "from": "\"Your payment is processing.\"",
+            "to": "\"Uw betaling wordt verwerkt.\""
+        },
+        {
+            "from": "\"Your payment was not successful, please try again.\"",
+            "to": "\"Uw betaling is niet gelukt, probeer het opnieuw.\""
+        },
+        {
+            "from": "\"Something went wrong.\"",
+            "to": "\"Er ging iets mis.\""
+        }
+    ],
+    "js/confirm_modal.js": [
+        {
+            "from": "'Are you sure?'",
+            "to": "'Weet u het zeker?'",
+            "times": 2
+        },
+        {
+            "from": "options.button || 'Yes'",
+            "to": "options.button || 'Ja'"
+        },
+        {
+            "from": "cancelButtonText: 'Cancel'",
+            "to": "cancelButtonText: 'Annuleren'"
+        }
+    ],
+    "js/signature_pad.js": [
+        {
+            "from": "'Sign here with your mouse, finger or pen'",
+            "to": "'Teken hier met uw muis, vinger of pen'"
+        },
+        {
+            "from": "'Write your full name above'",
+            "to": "'Vul hierboven uw volledige naam in'"
+        },
+        {
+            "from": "'Draw your signature here first - or choose Type'",
+            "to": "'Teken hier eerst uw handtekening - of kies Typen'"
+        }
+    ],
+    "js/itflow_select.js": [
+        {
+            "from": "? 'Choose' : 'Select'",
+            "to": "? 'Kies' : 'Selecteer'"
+        },
+        {
+            "from": "? 'Done' : 'Cancel'",
+            "to": "? 'Klaar' : 'Annuleren'"
+        },
+        {
+            "from": "? 'Search or add' : 'Search'",
+            "to": "? 'Zoeken of toevoegen' : 'Zoeken'"
+        },
+        {
+            "from": "count + ' selected' : 'None selected'",
+            "to": "count + ' geselecteerd' : 'Niets geselecteerd'"
+        },
+        {
+            "from": "'No matches' : 'Nothing to choose from'",
+            "to": "'Niets gevonden' : 'Niets om uit te kiezen'"
+        },
+        {
+            "from": "'Showing ' + this.view.length + ' of ' + this.total.toLocaleString() + ' - type to narrow it down'",
+            "to": "this.view.length + ' van ' + this.total.toLocaleString() + ' getoond - typ om te zoeken'"
+        }
+    ],
+    "js/passkey.js": [
+        {
+            "from": "'That passkey is already added here.'",
+            "to": "'Deze passkey is hier al toegevoegd.'"
+        },
+        {
+            "from": "'This browser or device can\\'t make a passkey that ITFlow can use.'",
+            "to": "'Deze browser of dit apparaat kan geen bruikbare passkey maken.'"
+        },
+        {
+            "from": "'No passkey was used - it was cancelled or timed out, or there isn\\'t one for this address on this device.'",
+            "to": "'Er is geen passkey gebruikt - het is geannuleerd of verlopen, of er is er geen voor dit adres op dit apparaat.'"
+        },
+        {
+            "from": "'That passkey didn\\'t sign you in.'",
+            "to": "'Inloggen met deze passkey is niet gelukt.'"
+        },
+        {
+            "from": "'This browser can\\'t make passkeys - try a current Chrome, Edge, Safari or Firefox.'",
+            "to": "'Deze browser kan geen passkeys maken - probeer een recente Chrome, Edge, Safari of Firefox.'"
+        },
+        {
+            "from": "'The passkey wasn\\'t added - try again.'",
+            "to": "'De passkey is niet toegevoegd - probeer het opnieuw.'"
+        },
+        {
+            "from": "'The passkey didn\\'t work - try again.'",
+            "to": "'De passkey werkte niet - probeer het opnieuw.'",
+            "times": 2
+        }
+    ],
+    "js/pretty_content.js": [
+        {
+            "from": "'Click to see it full size'",
+            "to": "'Klik voor volledige grootte'"
+        }
+    ],
+    "client/ticket_add.php": [
+        {
+            "from": "><?= $priority ?></option>",
+            "to": "><?= strtr($priority, ['Low' => 'Laag', 'Medium' => 'Normaal', 'High' => 'Hoog', 'Urgent' => 'Dringend']) ?></option>"
+        }
+    ],
+    "functions/billing.php": [
+        {
+            "from": "<span class=\"badge rounded-pill text-bg-danger\">Expired</span>",
+            "to": "<span class=\"badge rounded-pill text-bg-danger\">Verlopen</span>"
+        },
+        {
+            "from": "['' => 'One-time', 'month' => 'Each month', 'quarter' => 'Each quarter', 'year' => 'Each year']",
+            "to": "['' => 'Eenmalig', 'month' => 'Per maand', 'quarter' => 'Per kwartaal', 'year' => 'Per jaar']"
+        },
+        {
+            "from": "return ['quarter' => 'quarter', 'year' => 'year'][(string) $frequency] ?? 'month';",
+            "to": "return ['quarter' => 'kwartaal', 'year' => 'jaar'][(string) $frequency] ?? 'maand';"
+        },
+        {
+            "from": "return ['month' => 'Monthly', 'quarter' => 'Quarterly', 'year' => 'Yearly'];",
+            "to": "return ['month' => 'Maandelijks', 'quarter' => 'Per kwartaal', 'year' => 'Jaarlijks'];"
+        },
+        {
+            "from": "' ' . ($late === 1 ? 'day' : 'days') . ' overdue</span>'",
+            "to": "' ' . ($late === 1 ? 'dag' : 'dagen') . ' te laat</span>'"
+        },
+        {
+            "from": "title=\"Past its due date\"",
+            "to": "title=\"Over de vervaldatum\""
+        },
+        {
+            "from": "me-1\"></i>Due today</span>'",
+            "to": "me-1\"></i>Vervalt vandaag</span>'"
+        },
+        {
+            "from": "me-1\"></i>Due in ' . $days . ' ' . ($days === 1 ? 'day' : 'days') . '</span>'",
+            "to": "me-1\"></i>Vervalt over ' . $days . ' ' . ($days === 1 ? 'dag' : 'dagen') . '</span>'"
+        },
+        {
+            "from": ">Expired ' . (-$days) . ' ' . (-$days === 1 ? 'day' : 'days') . ' ago</span>'",
+            "to": ">' . (-$days) . ' ' . (-$days === 1 ? 'dag' : 'dagen') . ' geleden verlopen</span>'"
+        },
+        {
+            "from": ">Expires today</span>'",
+            "to": ">Verloopt vandaag</span>'"
+        },
+        {
+            "from": ">Expires in ' . $days . ' ' . ($days === 1 ? 'day' : 'days') . '</span>'",
+            "to": ">Verloopt over ' . $days . ' ' . ($days === 1 ? 'dag' : 'dagen') . '</span>'"
+        }
+    ],
+    "functions/sla.php": [
+        {
+            "from": "function formatSlaMinutes($minutes, $exact = false)\n{",
+            "to": "function formatSlaMinutes($minutes, $exact = false)\n{\n    return strtr(formatSlaMinutesEnglish($minutes, $exact), ['business hours' => 'werkuren', 'business hour' => 'werkuur', 'business days' => 'werkdagen',\n        'business day' => 'werkdag', ' hours' => ' uur', ' hour' => ' uur', ' days' => ' dagen', ' day' => ' dag', ' minutes' => ' minuten', ' minute' => ' minuut']);\n}\n\n/** The words the contract document is made with - it is compared by its hash, so they never change. */\nfunction formatSlaMinutesEnglish($minutes, $exact = false)\n{",
+            "group": "sla"
+        },
+        {
+            "from": "date($config_time_format, strtotime($start)) . ' - ' . date($config_time_format, strtotime($end))",
+            "to": "date('g:i A', strtotime($start)) . ' - ' . date('g:i A', strtotime($end))"
+        }
+    ],
+    "functions/contract.php": [
+        {
+            "from": "return formatSlaMinutes($minutes, true);",
+            "to": "return formatSlaMinutesEnglish($minutes, true);",
+            "group": "sla"
+        }
+    ],
+    "client/contracts.php": [
+        {
+            "from": "contractTermLabel($row['contract_term_months'])",
+            "to": "strtr(contractTermLabel($row['contract_term_months']), ['Monthly' => 'Maandelijks', ' months' => ' maanden', ' month' => ' maand', ' years' => ' jaar', ' year' => ' jaar', ' hours' => ' uur', ' hour' => ' uur'])"
+        },
+        {
+            "from": "escapeHtml(contractTypeLabel($row['contract_type']))",
+            "to": "escapeHtml(portalWords(contractTypeLabel($row['contract_type'])))",
+            "group": "portalwords"
+        }
+    ],
+    "client/contract.php": [
+        {
+            "from": "contractTermLabel($contract['contract_term_months'])",
+            "to": "strtr(contractTermLabel($contract['contract_term_months']), ['Monthly' => 'Maandelijks', ' months' => ' maanden', ' month' => ' maand', ' years' => ' jaar', ' year' => ' jaar', ' hours' => ' uur', ' hour' => ' uur'])"
+        },
+        {
+            "from": "contractHoursWords($monthly)",
+            "to": "strtr(contractHoursWords($monthly), ['Monthly' => 'Maandelijks', ' months' => ' maanden', ' month' => ' maand', ' years' => ' jaar', ' year' => ' jaar', ' hours' => ' uur', ' hour' => ' uur'])"
+        },
+        {
+            "from": "'Type' => contractTypeLabel($contract['contract_type'])",
+            "to": "'Type' => portalWords(contractTypeLabel($contract['contract_type']))",
+            "group": "portalwords"
+        }
+    ],
+    "client/statement.php": [
+        {
+            "from": "<?= escapeHtml($bucket) ?>",
+            "to": "<?= escapeHtml(strtr((string) $bucket, ['Current' => 'Nog niet vervallen', 'Over 90 days' => 'Meer dan 90 dagen', ' days' => ' dagen'])) ?>"
+        }
+    ],
+    "functions/billing_pdf.php": [
+        {
+            "from": "$label($bucket)",
+            "to": "$label(strtr((string) $bucket, ['Current' => 'Nog niet vervallen', 'Over 90 days' => 'Meer dan 90 dagen', ' days' => ' dagen']))"
+        },
+        {
+            "from": ";\">by ' . $e(formatDate($row['invoice_due'])",
+            "to": ";\">uiterlijk ' . $e(formatDate($row['invoice_due'])"
+        },
+        {
+            "from": "'Page ' . $this->getAliasNumPage() . ' of '",
+            "to": "'Pagina ' . $this->getAliasNumPage() . ' van '"
+        }
+    ],
+    "client/post.php": [
+        {
+            "from": "Your PIN needs to be at least 4 characters, and cannot contain < or >",
+            "to": "Uw pincode moet minimaal 4 tekens zijn en mag geen < of > bevatten"
+        }
+    ],
+    "functions/calendar.php": [
+        {
+            "from": "'You are invited to the event below. The invitation is attached, so it can go straight into your calendar.'",
+            "to": "'U bent uitgenodigd voor de afspraak hieronder. De uitnodiging is bijgevoegd, zodat u hem direct in uw agenda kunt zetten.'"
+        },
+        {
+            "from": "'The event below has changed. The attached invitation updates the one in your calendar.'",
+            "to": "'De afspraak hieronder is gewijzigd. De bijgevoegde uitnodiging werkt uw agenda bij.'"
+        },
+        {
+            "from": "'The event below has been cancelled. The attached cancellation takes it off your calendar.'",
+            "to": "'De afspraak hieronder is geannuleerd. De bijgevoegde annulering haalt hem uit uw agenda.'"
+        },
+        {
+            "from": "['invite' => 'Invitation', 'update' => 'Updated', 'cancel' => 'Cancelled'][$kind] ?? 'Invitation'",
+            "to": "['invite' => 'Uitnodiging', 'update' => 'Gewijzigd', 'cancel' => 'Geannuleerd'][$kind] ?? 'Uitnodiging'"
+        },
+        {
+            "from": "$cancel ? 'You get this because you were invited to this event.' : 'You get this because you are invited to this event.'",
+            "to": "$cancel ? 'U ontvangt dit omdat u was uitgenodigd voor deze afspraak.' : 'U ontvangt dit omdat u bent uitgenodigd voor deze afspraak.'"
+        },
+        {
+            "from": "['invite' => 'Invitation', 'update' => 'Event changed', 'cancel' => 'Event cancelled'][$kind] ?? 'Invitation'",
+            "to": "['invite' => 'Uitnodiging', 'update' => 'Afspraak gewijzigd', 'cancel' => 'Afspraak geannuleerd'][$kind] ?? 'Uitnodiging'"
+        },
+        {
+            "from": "['When' => $when, 'Repeats' => (string) $repeat, 'Where' => $where]",
+            "to": "['Wanneer' => $when, 'Herhaling' => (string) $repeat, 'Waar' => $where]"
+        },
+        {
+            "from": "['label' => 'Join the meeting', 'url' => $meeting",
+            "to": "['label' => 'Deelnemen aan de vergadering', 'url' => $meeting"
+        },
+        {
+            "from": "return date('D, M j, Y', $s) . ' (all day)';",
+            "to": "return date('d-m-Y', $s) . ' (hele dag)';"
+        },
+        {
+            "from": "return date('D, M j', $s) . ' - ' . date('D, M j, Y', $e) . ' (all day)';",
+            "to": "return date('d-m', $s) . ' - ' . date('d-m-Y', $e) . ' (hele dag)';"
+        },
+        {
+            "from": "return date('D, M j, Y g:i A', $s) . ($e > $s ? ' - ' . date('g:i A', $e) : '');",
+            "to": "return date('d-m-Y H:i', $s) . ($e > $s ? ' - ' . date('H:i', $e) : '');"
+        },
+        {
+            "from": "return date('D, M j, g:i A', $s) . ' - ' . date('D, M j, Y g:i A', $e);",
+            "to": "return date('d-m H:i', $s) . ' - ' . date('d-m-Y H:i', $e);"
+        }
+    ],
+    "functions/contract_signature.php": [
+        {
+            "from": "$term = contractTermLabel($round['contract_term_months'])",
+            "to": "$term = strtr(contractTermLabel($round['contract_term_months']), ['Monthly' => 'Maandelijks', ' months' => ' maanden', ' month' => ' maand', ' years' => ' jaar', ' year' => ' jaar', ' hours' => ' uur', ' hour' => ' uur'])"
+        }
+    ],
+    "functions/ticket_vendor.php": [
+        {
+            "from": "return \"$n minute\" . ($n === 1 ? '' : 's');",
+            "to": "return \"$n \" . ($n === 1 ? 'minuut' : 'minuten');"
+        },
+        {
+            "from": "return \"$n hour\" . ($n === 1 ? '' : 's');",
+            "to": "return \"$n uur\";"
+        },
+        {
+            "from": "return \"$n day\" . ($n === 1 ? '' : 's');",
+            "to": "return \"$n \" . ($n === 1 ? 'dag' : 'dagen');"
+        },
+        {
+            "from": "\"You get this as the agent $reference is assigned to.\"",
+            "to": "\"U ontvangt dit als behandelaar van $reference.\""
+        }
+    ],
+    "functions/ticket_reply_recipients.php": [
+        {
+            "from": "\"You get this as the contact on ticket $reference with $company_name.\"",
+            "to": "\"U ontvangt dit als contact van ticket $reference bij $company_name.\""
+        },
+        {
+            "from": "\"You get this because you are copied in on ticket $reference - ask $company_name if you would like to stop.\"",
+            "to": "\"U ontvangt dit omdat u in de cc staat van ticket $reference - laat het $company_name weten als u dit niet meer wilt.\""
+        },
+        {
+            "from": "\"You get this because $company_name copied you in on ticket $reference - ask $company_name if you would like to stop.\"",
+            "to": "\"U ontvangt dit omdat $company_name u in de cc heeft gezet van ticket $reference - laat het $company_name weten als u dit niet meer wilt.\""
+        },
+        {
+            "from": "\"You get this because you asked for every update on $client_name's tickets - change that under Your account in the client portal.\"",
+            "to": "\"U ontvangt dit omdat u elke update van de tickets van $client_name wilt - wijzig dit bij Uw account in het klantportaal.\""
+        },
+        {
+            "from": "\"You get this because ticket $reference is assigned to you.\"",
+            "to": "\"U ontvangt dit omdat ticket $reference aan u is toegewezen.\""
+        },
+        {
+            "from": "?? \"You get this because $company_name copied you in on ticket $reference.\"",
+            "to": "?? \"U ontvangt dit omdat $company_name u in de cc heeft gezet van ticket $reference.\""
+        }
+    ],
+    "functions/ticket_helpers.php": [
+        {
+            "from": "\"You get this as the agent $reference is assigned to.\"",
+            "to": "\"U ontvangt dit als behandelaar van $reference.\""
+        },
+        {
+            "from": "\"You get this as an agent helping on $reference.\"",
+            "to": "\"U ontvangt dit omdat u helpt bij $reference.\""
+        },
+        {
+            "from": "'You get this as an agent helping on ' .",
+            "to": "'U ontvangt dit omdat u helpt bij ' ."
+        }
+    ],
+    "functions/ticket_mention.php": [
+        {
+            "from": "'You get this because ' . ($by !== '' ? $by : 'someone') . ' mentioned you in an internal note on ' . ticketReference($row) . '.'",
+            "to": "'U ontvangt dit omdat ' . ($by !== '' ? $by : 'iemand') . ' u heeft genoemd in een interne notitie bij ' . ticketReference($row) . '.'"
+        }
+    ],
+    "client/asset.php": [
+        {
+            "from": "['label' => $warranty['text']",
+            "to": "['label' => portalWords($warranty['text'])",
+            "group": "portalwords"
+        }
+    ],
+    "client/assets.php": [
+        {
+            "from": "'Warranty ' . $warranty['short']",
+            "to": "'Warranty ' . portalWords($warranty['short'])",
+            "group": "portalwords"
+        }
+    ],
+    "client/licenses.php": [
+        {
+            "from": "escapeHtml($seats['title'])",
+            "to": "escapeHtml(portalWords($seats['title']))",
+            "group": "portalwords"
+        },
+        {
+            "from": "escapeHtml($seats['text'])",
+            "to": "escapeHtml(portalWords($seats['text']))",
+            "group": "portalwords"
+        }
+    ],
+    "client/index.php": [
+        {
+            "from": "'line' => contractTypeLabel($row['contract_type']) . '",
+            "to": "'line' => portalWords(contractTypeLabel($row['contract_type'])) . '",
+            "group": "portalwords"
+        }
+    ],
+    "libs/adminlte/js/adminlte.min.js": [
+        {
+            "from": "textContent=\"Skip to main content\"",
+            "to": "textContent=\"Naar de inhoud\""
+        },
+        {
+            "from": "textContent=\"Skip to navigation\"",
+            "to": "textContent=\"Naar het menu\""
+        }
+    ],
+    "includes/page_title.php": [
+        {
+            "from": "    'software' => 'Licenses',",
+            "to": "    'guest_view_invoice' => 'Factuur', 'guest_view_quote' => 'Offerte', 'guest_view_contract' => 'Contract', 'guest_approve_ticket_task' => 'Taak goedkeuren',\n    'software' => 'Licenses',"
+        }
+    ],
+    "client/domains.php": [
+        {
+            "from": "portalStateBadge($state)",
+            "to": "portalStateBadge(['label' => portalWords($state['label'])] + $state)",
+            "times": 2,
+            "group": "portalwords"
+        }
+    ],
+    "includes/billing_paper.php": [
+        {
+            "from": ">by <?= formatDate($paper_row['invoice_due'])",
+            "to": ">uiterlijk <?= formatDate($paper_row['invoice_due'])"
+        }
+    ],
+    "agent/post/invoice.php": [
+        {
+            "from": "$email['kind'] !== 'Payment reminder'",
+            "to": "$email['kind'] !== 'Betalingsherinnering'",
+            "group": "reminder"
+        },
+        {
+            "from": "$email['kind'] === 'Payment reminder'",
+            "to": "$email['kind'] === 'Betalingsherinnering'",
+            "group": "reminder"
+        }
+    ],
+    "api/v1/invoices/send.php": [
+        {
+            "from": "$email['kind'] === 'Payment reminder'",
+            "to": "$email['kind'] === 'Betalingsherinnering'",
+            "group": "reminder"
+        }
+    ]
+}

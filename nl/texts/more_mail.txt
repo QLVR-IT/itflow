@@ -1,0 +1,28 @@
+You get this because you are copied in on ticket {1} - ask {2} if you would like to stop. ¦ U ontvangt dit omdat u in de cc staat van ticket {1} - laat het {2} weten als u dit niet meer wilt.
+- ask {1} if you would like to stop. ¦ - laat het {1} weten als u dit niet meer wilt.
+You get this because {1} copied you in on ticket {2} - ask {3} if you would like to stop. ¦ U ontvangt dit omdat {1} u in de cc heeft gezet van ticket {2} - laat het {3} weten als u dit niet meer wilt.
+{1} wrote about ticket {2}. ¦ {1} heeft u geschreven over ticket {2}.
+in the client portal ¦ in het klantportaal
+You get this at the new-ticket address in Admin > Settings > Tickets. ¦ U ontvangt dit op het adres voor nieuwe tickets bij Admin > Settings > Tickets.
+You get this at the new-ticket address in Admin > Settings > Tickets, as nobody is assigned {1}. ¦ U ontvangt dit op het adres voor nieuwe tickets bij Admin > Settings > Tickets, omdat niemand {1} behandelt.
+You get this at the SLA alert address in Admin > Settings > Tickets > SLAs. ¦ U ontvangt dit op het adres voor SLA-meldingen bij Admin > Settings > Tickets > SLAs.
+{1} tickets are yours ¦ {1} tickets zijn voor u
+{1} assigned these tickets to you. ¦ {1} heeft deze tickets aan u toegewezen.
+{1} assigned recurring tickets to you ¦ {1} heeft terugkerende tickets aan u toegewezen
+A recurring ticket is yours ¦ Een terugkerend ticket is voor u
+{1} recurring tickets are yours ¦ {1} terugkerende tickets zijn voor u
+{1} tickets have been assigned to you ¦ {1} tickets zijn aan u toegewezen
+Open Recurring Tickets ¦ Terugkerende tickets openen
+You get this because {1} mentioned you in an internal note on {2}. ¦ U ontvangt dit omdat {1} u heeft genoemd in een interne notitie bij {2}.
+the ticket was ¦ het ticket
+they were ¦ de tickets
+assigned to you in ITFlow. ¦ in ITFlow aan u toegewezen.
+Turn these emails off in Account > Preferences. ¦ U zet deze mails uit bij Account > Preferences.
+You get this as the agent {1} is assigned to. ¦ U ontvangt dit als behandelaar van {1}.
+They take ¦ Reactietijd leverancier
+Payment received - {1} - invoice {2} ¦ Betaling ontvangen - {1} - factuur {2}
+{1} paid {2} ¦ {1} heeft {2} betaald
+{1} payment of {2} on invoice {3} for {4}. ¦ {1}: {2} betaald op factuur {3} van {4}.
+They left a note: ¦ Met deze opmerking:
+is asking for a login - ¦ vraagt om inloggegevens -
+{1} at ¦ {1} van

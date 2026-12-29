@@ -1,0 +1,189 @@
+# Login page
+Your IP address has been blocked due to repeated failed login attempts. Please try again later. ¦ Uw IP-adres is geblokkeerd na te veel mislukte inlogpogingen. Probeer het later opnieuw.
+This action has been logged. ¦ Deze poging is vastgelegd.
+Your login session expired. Please sign in again. ¦ Uw inlogsessie is verlopen. Log opnieuw in.
+Your MFA session expired. Please sign in again. ¦ Uw 2FA-sessie is verlopen. Log opnieuw in.
+Your passkey sign in expired. Please sign in again. ¦ Het inloggen met een passkey is verlopen. Log opnieuw in.
+Your sign in expired. Please sign in again. ¦ Het inloggen is verlopen. Log opnieuw in.
+Incorrect username or password. ¦ Onjuiste gebruikersnaam of wachtwoord.
+don't sign in with a password here. ¦ loggen hier niet in met een wachtwoord.
+Too many wrong passwords for this address - wait ¦ Te vaak een verkeerd wachtwoord voor dit adres - wacht
+minutes, then try again. ¦ minuten en probeer het dan opnieuw.
+Too many incorrect 2FA codes. Please wait 10 minutes and sign in again. ¦ Te veel onjuiste 2FA-codes. Wacht 10 minuten en log opnieuw in.
+Please enter a valid 2FA code. ¦ Vul een geldige 2FA-code in.
+Sign In with ¦ Inloggen met
+{1} | Login ¦ {1} | Inloggen
+Log in as Agent ¦ Inloggen als medewerker
+Log in as Client ¦ Inloggen als klant
+# Portal
+(expired) ¦ (verlopen)
+(you) ¦ (u)
+Job title ¦ Functie
+Works at ¦ Werkt bij
+File ID required ¦ Bestand ontbreekt
+Attachment ID required ¦ Bijlage ontbreekt
+Set up again ¦ Opnieuw instellen
+{1} {2} over de vervaldatum, en automatisch betalen werkt alleen op de vervaldatum. ¦ {1} {2} over de vervaldatum, en automatisch betalen werkt alleen op de vervaldatum.
+Saved card ¦ Opgeslagen kaart
+No portal access ¦ Geen toegang tot het portaal
+Portal access off ¦ Toegang tot het portaal uit
+Signs in with ¦ Logt in met
+Signs in with a password ¦ Logt in met een wachtwoord
+QR code for your authenticator app ¦ QR-code voor uw authenticator-app
+Nothing in ¦ Niets in
+Pages here ¦ Pagina's hier
+# Shared links
+Credential request ¦ Verzoek om inloggegevens
+Not like that. ¦ Dat kan niet.
+Not something this link does. ¦ Dat kan niet met deze link.
+QR code of the link ¦ QR-code van de link
+This unsubscribe link isn't working. ¦ Deze afmeldlink werkt niet.
+This unsubscribe link isn't working.\n ¦ Deze afmeldlink werkt niet.\n
+IT Documentation.pdf ¦ IT-documentatie.pdf
+# Mail texts ITFlow starts with - what is saved in Edit Wording goes first
+We have marked ticket [Ticket] resolved.\n\nIf that sorts it, there is nothing more to do - it closes by itself after [Closes After]. If not, reply to this email or reopen it and tell us what is still wrong. ¦ We hebben ticket [Ticket] als opgelost gemarkeerd.\n\nIs het daarmee opgelost, dan hoeft u niets te doen - het ticket sluit vanzelf na [Closes After]. Zo niet, reageer dan op deze mail of heropen het ticket en laat ons weten wat er nog niet goed gaat.
+Ticket task approval required - [Subject] ¦ Goedkeuring nodig voor een taak - [Subject]
+Thank you for getting in touch. Your ticket [Ticket] - [Subject] is with [Agent], who will be in touch with you shortly.\n\n ¦ Bedankt voor uw bericht. Uw ticket [Ticket] - [Subject] is in behandeling bij [Agent], die binnenkort contact met u opneemt.\n\n
+If you have anything to add in the meantime, just reply to this email. ¦ Wilt u in de tussentijd nog iets toevoegen, reageer dan op deze mail.
+We have tried to reach you a few times about this ticket but have not heard back, so we are marking it resolved for now.\n\n ¦ We hebben u een paar keer geprobeerd te bereiken over dit ticket, maar nog niets gehoord. Daarom markeren we het voorlopig als opgelost.\n\n
+If you still need help, just reply to this email and we will pick it up again.\n\nThank you,\n[Agent] ¦ Hebt u nog hulp nodig, reageer dan op deze mail en we pakken het weer op.\n\nMet vriendelijke groet,\n[Agent]
+You replied to ticket [Ticket] - "[Subject]" - which is closed. Your reply is kept with it, but the ticket isn't reopened, so nobody will act on it.\n\nTo raise a new ticket, send a new email to [Support Email]. ¦ U hebt gereageerd op ticket [Ticket] - "[Subject]" - maar dat is gesloten. Uw reactie is erbij bewaard, maar het ticket wordt niet heropend, dus er wordt niets mee gedaan.\n\nStuur voor een nieuw ticket een nieuwe mail naar [Support Email].
+" - which is closed. Your reply is kept with it, but the ticket isn't reopened, so nobody will act on it. ¦ " - maar dat is gesloten. Uw reactie is erbij bewaard, maar het ticket wordt niet heropend, dus er wordt niets mee gedaan.
+# Invoice mails
+Overdue: invoice {1} is {2} ¦ Achterstallig: factuur {1} is {2}
+are past due, with {1} still outstanding - the oldest by {2} ¦ zijn over de vervaldatum, met nog {1} openstaand - de oudste al {2}
+Online card ¦ Online met kaart
+Its payment provider ¦ De betaalprovider
+, before it is due ¦ , vóór de vervaldatum
+Recorded as paid ¦ Als betaald geregistreerd
+Autopay won't charge ¦ Automatisch betalen werkt niet
+Autopay is on, but it won't go through on {1} - {2}. ¦ Automatisch betalen staat aan, maar zal op {1} niet lukken - {2}.
+Won't go through on {1} - {2}. ¦ Zal op {1} niet lukken - {2}.
+Autopay once sent ¦ Automatisch na verzending
+Turned off for this recurring invoice ¦ Uitgezet voor deze terugkerende factuur
+Card payments are off - Stripe isn't set up in Payment Providers ¦ Kaartbetalingen staan uit - Stripe is niet ingesteld bij Payment Providers
+# Ticket mails
+To answer, just reply to this email - keep the ticket number in the subject. ¦ Reageer op deze mail om te antwoorden - laat het ticketnummer in het onderwerp staan.
+You get this because you are copied in on ticket ¦ U krijgt deze mail omdat u in de cc staat van ticket
+The request ¦ De aanvraag
+You get this as a {1} contact for ¦ U krijgt deze mail als {1}-contact van
+, by ¦ , uiterlijk
+The {1} due on {2} by {3} was missed. ¦ De {1} op {2} van uiterlijk {3} is niet gehaald.
+{1} is close to its {2} SLA - it is due by {3}. ¦ {1} nadert de {2}-SLA - uiterlijk {3}.
+Open in ITFlow ¦ Openen in ITFlow
+You get this as the agent ¦ U krijgt deze mail als behandelaar
+You get this because ¦ U krijgt deze mail omdat
+Open your tickets ¦ Uw tickets openen
+# PDF
+ACCEPTED FOR ¦ GEACCEPTEERD NAMENS
+How it was accepted ¦ Hoe de offerte is geaccepteerd
+Quote fingerprint ¦ Kenmerk offerte
+Pay online ¦ Online betalen
+View online ¦ Online bekijken
+Answer online ¦ Online reageren
+Scan to open this invoice and pay it by card. ¦ Scan om deze factuur te openen en met een kaart te betalen.
+Scan to open this invoice online. ¦ Scan om deze factuur online te openen.
+Scan to open this quote to sign it and accept it, or to decline it. ¦ Scan om deze offerte te openen en te ondertekenen of af te wijzen.
+Statement for ¦ Rekeningoverzicht voor
+· Statement · ¦ · Rekeningoverzicht ·
+Statement date ¦ Datum overzicht
+Up to ¦ Tot en met
+Nothing owed in this period. ¦ Niets openstaand in deze periode.
+Nothing on it yet. ¦ Nog geen regels.
+Accepted and signed for ¦ Geaccepteerd en ondertekend namens
+In the client portal ¦ In het klantportaal
+From the link in the email ¦ Via de link in de mail
+IP address ¦ IP-adres
+Signature drawn ¦ Handtekening getekend
+Signature typed ¦ Handtekening getypt
+## client/asset.php
+Home ¦ Start
+Status ¦ Status
+Active ¦ Actief
+## client/assets.php
+Warranty ¦ Garantie
+## client/contact.php
+Contact ¦ Contact
+## client/functions.php @portalNav
+Devices ¦ Apparaten
+## client/index.php
+Invoices ¦ Facturen
+## client/invoice.php
+Cancelled ¦ Geannuleerd
+## client/kb.php
+Other ¦ Overig
+## guest/kb.php
+Other ¦ Overig
+## client/kb_article.php
+Help ¦ Hulp
+## client/post.php
+Nothing ¦ Niets
+Passkey ¦ Passkey
+## client/profile.php
+Change ¦ Wijzigen
+## client/recurring_invoice.php
+Autopay ¦ Automatisch betalen
+## client/recurring_invoices.php
+Autopay ¦ Automatisch betalen
+## client/saved_payment_methods.php
+Autopay ¦ Automatisch betalen
+## client/search.php
+Help ¦ hulp
+Your ¦ Uw
+Closed ¦ Gesloten
+## client/ticket.php
+Received ¦ Ontvangen
+Resolved ¦ Opgelost
+Closed ¦ Gesloten
+Your ¦ Uw
+" title="Download ¦ " title="Downloaden:
+## client/unpaid_invoices.php
+Expired ¦ Verlopen
+## client/includes/contact_form.php
+Save ¦ Opslaan
+Roles ¦ Rollen
+Technical ¦ Technisch
+## client/invite.php
+Technical ¦ Technisch
+## guest/guest_card_update.php
+Expired ¦ Verlopen
+Expires ¦ Verloopt
+## guest/guest_view_invoice.php
+On ¦ Op
+Cancelled ¦ Geannuleerd
+Dated ¦ Datum
+## guest/guest_view_ticket.php
+Received ¦ Ontvangen
+Resolved ¦ Opgelost
+Closed ¦ Gesloten
+Request ¦ Aanvraag
+Client ¦ Klant
+" title="Download ¦ " title="Downloaden:
+## guest/unsubscribe.php
+Unsubscribed.\n ¦ Afgemeld.\n
+## functions/billing_email.php
+Client ¦ Klant
+Invoices ¦ Facturen
+## functions/billing_pay.php
+Autopay ¦ Automatisch betalen
+Charged ¦ Afgeschreven
+## functions/billing_pdf.php @billingPdfRender @billingStatementPdfRender
+ITEM ¦ OMSCHRIJVING
+QTY ¦ AANTAL
+PACKED ¦ INGEPAKT
+PRICE ¦ PRIJS
+TAX ¦ BTW
+AMOUNT ¦ BEDRAG
+Credit ¦ Creditering
+Statement ¦ Rekeningoverzicht
+Period ¦ Periode
+STATEMENT ¦ REKENINGOVERZICHT
+DATE ¦ DATUM
+INVOICE ¦ FACTUUR
+DUE ¦ VERVALT
+TOTAL ¦ TOTAAL
+BALANCE ¦ OPENSTAAND
+## includes/billing_paper.php
+Credit ¦ Creditering
+## functions/format.php
+Unassigned ¦ Niet toegewezen

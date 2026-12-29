@@ -1,0 +1,459 @@
+You're viewing the portal as ¦ U bekijkt het portaal als
+- nothing can be changed ¦ - er kan niets worden gewijzigd
+Markdown isn't available here. ¦ Markdown is hier niet beschikbaar.
+That is too long to convert - over 4 MB. ¦ Dit is te lang om om te zetten - meer dan 4 MB.
+Give the ticket a subject and tell us what is happening ¦ Geef het ticket een onderwerp en vertel ons wat er aan de hand is
+That request form isn't available any more - tell us what you need here ¦ Dit aanvraagformulier is niet meer beschikbaar - vertel ons hier wat u nodig heeft
+Write a reply first ¦ Schrijf eerst een reactie
+Phone numbers saved ¦ Telefoonnummers opgeslagen
+That password was not right - your PIN has not been changed ¦ Dit wachtwoord klopt niet - uw pincode is niet gewijzigd
+Your PIN needs to be at least 4 characters, and cannot contain < or > ¦ Uw pincode moet minimaal 4 tekens hebben, zonder < of >
+Phone PIN saved ¦ Telefonische pincode opgeslagen
+That task isn't waiting for your approval ¦ Deze taak wacht niet op uw goedkeuring
+Task approved - thank you ¦ Taak goedgekeurd - dank u wel
+This ticket can't be resolved yet ¦ Dit ticket kan nog niet worden opgelost
+Only a resolved ticket can be closed ¦ Alleen een opgelost ticket kan worden gesloten
+There is nothing to put on a statement ¦ Er is niets om op een overzicht te zetten
+That is not your current password - your password has not been changed ¦ Dit is niet uw huidige wachtwoord - uw wachtwoord is niet gewijzigd
+Your password has not been changed. ¦ Uw wachtwoord is niet gewijzigd.
+The two new passwords are not the same - your password has not been changed ¦ De nieuwe wachtwoorden zijn niet gelijk - uw wachtwoord is niet gewijzigd
+Your password is changed ¦ Uw wachtwoord is gewijzigd
+Passkeys can't be added to this account. ¦ Aan dit account kunnen geen passkeys worden toegevoegd.
+added - sign in with it next time, no password needed ¦ toegevoegd - log hier voortaan mee in, zonder wachtwoord
+removed - it no longer signs you in ¦ verwijderd - u kunt er niet meer mee inloggen
+That code did not match - check the time on your phone is right, and enter the newest code ¦ Deze code klopt niet - controleer of de tijd op uw telefoon juist is en vul de nieuwste code in
+Two-step sign-in is on - signing in will ask for a code from your app ¦ Inloggen in twee stappen staat aan - bij het inloggen wordt om een code uit uw app gevraagd
+asks everyone to use two-step sign-in, so it stays on ¦ vraagt iedereen om in twee stappen in te loggen, dus het blijft aan
+That is not your current password - two-step sign-in is still on ¦ Dit is niet uw huidige wachtwoord - inloggen in twee stappen staat nog aan
+Two-step sign-in is off ¦ Inloggen in twee stappen staat uit
+Done - every browser asks for a code next time ¦ Klaar - elke browser vraagt de volgende keer om een code
+Saved - those are the emails you will get ¦ Opgeslagen - deze mails ontvangt u voortaan
+Add your mobile first ¦ Voeg eerst uw mobiele nummer toe
+Saved - we'll text you about your tickets, visits and invoices ¦ Opgeslagen - u krijgt sms'jes over uw tickets, bezoeken en facturen
+Saved - we won't text you ¦ Opgeslagen - u krijgt geen sms'jes van ons
+That contact can't be changed here ¦ Dit contact kan hier niet worden gewijzigd
+A contact needs a name ¦ Een contact heeft een naam nodig
+is not an email address ¦ is geen e-mailadres
+- but their portal access could not be set up: ¦ - maar de toegang tot het portaal kon niet worden ingesteld:
+and emailed them an invite to the portal ¦ en een uitnodiging voor het portaal gemaild
+and gave them portal access - email is not set up here, so ask us to send them how to sign in ¦ en toegang tot het portaal gegeven - e-mail is hier niet ingesteld, dus vraag ons om de inloginstructies te sturen
+That contact's access can't be changed here ¦ De toegang van dit contact kan hier niet worden gewijzigd
+'s portal access is off. Tell us below what else to close down - their email, accounts and devices - and their last day. ¦ heeft geen toegang meer tot het portaal. Geef hieronder aan wat er nog meer dicht moet - e-mail, accounts en apparaten - en wat de laatste werkdag is.
+Offboarding: {1} has left ¦ Uitdiensttreding: {1} is uit dienst
+'s portal access is off ¦ heeft geen toegang meer tot het portaal
+Invite emailed to ¦ Uitnodiging gemaild naar
+can sign in now - email is not set up here, so ask us to send them how ¦ kan nu inloggen - e-mail is hier niet ingesteld, dus vraag ons om de instructies te sturen
+Invites can't be sent just now - add the person instead, or ask us ¦ Uitnodigingen kunnen nu niet worden verstuurd - voeg de persoon toe, of vraag het ons
+Put in an email address to invite ¦ Vul een e-mailadres in om uit te nodigen
+That is ¦ Dat zijn
+addresses - invite up to ¦ adressen - nodig er maximaal
+at a time ¦ tegelijk uit
+(not an email address) ¦ (geen e-mailadres)
+- we email you when they join ¦ - wij mailen u als zij zich aanmelden
+Left out: ¦ Overgeslagen:
+That invite isn't waiting any more - they may have joined already ¦ Deze uitnodiging staat niet meer open - misschien is de persoon al aangemeld
+The invite couldn't be sent just now - try again later, or ask us ¦ De uitnodiging kon nu niet worden verstuurd - probeer het later opnieuw, of vraag het ons
+Sent the invite to ¦ Uitnodiging verstuurd naar
+again, with a new link ¦ , met een nieuwe link
+Cancelled the invite to ¦ Uitnodiging ingetrokken voor
+That quote isn't here ¦ Deze offerte staat hier niet
+The quote was not accepted yet. ¦ De offerte is nog niet geaccepteerd.
+Put your name to your answer ¦ Vul uw naam in bij uw antwoord
+Thank you - quote ¦ Dank u wel - offerte
+is accepted and our team has been told ¦ is geaccepteerd en ons team weet ervan
+declined - thank you for letting us know ¦ afgewezen - bedankt dat u het laat weten
+That request was withdrawn, so it wasn't signed ¦ Dit verzoek is ingetrokken, dus er is niet getekend
+It has already been signed ¦ Het is al ondertekend
+The contract changed while you had it open - read it again before signing ¦ Het contract is gewijzigd terwijl u het open had - lees het opnieuw voordat u tekent
+It was not signed yet. ¦ Het is nog niet ondertekend.
+It couldn't be signed - it may have just been withdrawn ¦ Ondertekenen is niet gelukt - het is misschien net ingetrokken
+Signed - thank you. We'll countersign ¦ Ondertekend - dank u wel. Wij tekenen ook
+and email you a copy. ¦ en mailen u een exemplaar.
+Files can only be sent with an accepted quote ¦ Bestanden kunt u alleen sturen bij een geaccepteerde offerte
+Sent - thank you. ¦ Verstuurd - dank u wel.
+is with us now ¦ is bij ons binnen
+- but ¦ - maar
+could not be taken. Only PDFs can be sent ¦ kon niet worden verwerkt. U kunt alleen PDF's sturen
+That file could not be taken - only PDFs can be sent ¦ Dit bestand kon niet worden verwerkt - u kunt alleen PDF's sturen
+That page was out of date - check the invoices and try again ¦ Deze pagina was verouderd - controleer de facturen en probeer het opnieuw
+Your card was charged, but we could not record the payment here - we have been told and will put it right ¦ Er is van uw kaart afgeschreven, maar wij konden de betaling hier niet verwerken - wij hebben een melding gekregen en lossen dit op
+Thank you - your payment of ¦ Dank u wel - uw betaling van
+went through ¦ is gelukt
+That payment could not be found ¦ Deze betaling is niet gevonden
+We could not check that payment just now - if your card was charged, it will show here shortly ¦ Wij konden deze betaling nu niet controleren - als er is afgeschreven, ziet u dat hier binnenkort
+Your payment is processing - the invoices show as paid once it clears ¦ Uw betaling wordt verwerkt - de facturen staan op betaald zodra die binnen is
+That payment did not go through - nothing was charged. Try again, or use another card ¦ Deze betaling is niet gelukt - er is niets afgeschreven. Probeer het opnieuw of gebruik een andere kaart
+Thank you - now add your card ¦ Dank u wel - voeg nu uw kaart toe
+Card payments could not be set up just now - try again ¦ Kaartbetalingen konden nu niet worden ingesteld - probeer het opnieuw
+Your card details are no longer with Stripe - add your card again to save it ¦ Uw kaartgegevens staan niet meer bij Stripe - voeg uw kaart opnieuw toe
+Card payments are not set up for you yet - add your card again ¦ Kaartbetalingen zijn nog niet voor u ingesteld - voeg uw kaart opnieuw toe
+That card setup ran out - try again ¦ Het toevoegen van de kaart is verlopen - probeer het opnieuw
+That card setup isn't yours ¦ Deze kaartregistratie is niet van u
+Your payment method could not be saved just now - try again ¦ Uw betaalmethode kon nu niet worden opgeslagen - probeer het opnieuw
+Payment method saved - thank you ¦ Betaalmethode opgeslagen - dank u wel
+That payment method isn't here ¦ Deze betaalmethode staat hier niet
+Your payment method could not be removed just now - try again ¦ Uw betaalmethode kon nu niet worden verwijderd - probeer het opnieuw
+Payment method {1} removed ¦ Betaalmethode {1} verwijderd
+That recurring invoice isn't here ¦ Deze terugkerende factuur staat hier niet
+That page was out of date, so nothing was charged for it - pay it from the invoice ¦ Deze pagina was verouderd, dus er is niets afgeschreven - betaal vanaf de factuur
+{1}. What was past due wasn't paid: ¦ {1}. Wat over de vervaldatum was, is niet betaald:
+{1}. Your payment of ¦ {1}. Uw betaling van
+Give the document a name and write something in it ¦ Geef het document een naam en schrijf er iets in
+Give the document a name and choose a file ¦ Geef het document een naam en kies een bestand
+That file could not be taken - upload a PDF, Word, OpenDocument, RTF or text file ¦ Dit bestand kon niet worden verwerkt - upload een PDF-, Word-, OpenDocument-, RTF- of tekstbestand
+Something went wrong uploading the file - please try again ¦ Er ging iets mis bij het uploaden - probeer het opnieuw
+You sign in with it ¦ U logt hiermee in
+None - you see your own tickets ¦ Geen - u ziet uw eigen tickets
+Please update my details ¦ Verzoek om mijn gegevens aan te passen
+Signing in asks for a code from your authenticator app ¦ Bij het inloggen wordt een code uit uw authenticator-app gevraagd
+A code from an app on your phone, as well as your password ¦ Een code uit een app op uw telefoon, naast uw wachtwoord
+- or, as it can't be shown here, type the key in ¦ - of typ de sleutel in, omdat de code hier niet getoond kan worden
+Sign in with your fingerprint, face or PIN - no password needed ¦ Log in met uw vingerafdruk, gezicht of pincode - zonder wachtwoord
+Sign in with your fingerprint, face or PIN instead of your password ¦ Log in met uw vingerafdruk, gezicht of pincode in plaats van uw wachtwoord
+You have not set one. ¦ U heeft er nog geen ingesteld.
+Yours is ¦ Uw pincode is
+New PIN ¦ Nieuwe pincode
+Replace it with ¦ Vervangen door
+Your details, the emails you get from us and how you sign in ¦ Uw gegevens, de mails die u van ons krijgt en hoe u inlogt
+{1} asks everyone to use two-step sign-in. ¦ {1} vraagt iedereen om in twee stappen in te loggen.
+Set it up below to carry on - it takes a minute with an authenticator app on your phone. ¦ Stel het hieronder in om verder te gaan - het duurt een minuut met een authenticator-app op uw telefoon.
+Your details ¦ Uw gegevens
+Ask us to change them ¦ Vraag ons om ze te wijzigen
+Your phone numbers ¦ Uw telefoonnummers
+So we can reach you about a ticket without hunting for a number. Clear one to remove it. ¦ Zodat wij u snel kunnen bereiken over een ticket. Maak een veld leeg om het nummer te verwijderen.
+Extension ¦ Toestel
+Save Numbers ¦ Nummers opslaan
+Emails from us ¦ Mails van ons
+About your tickets ¦ Over uw tickets
+About other tickets at {1} ¦ Over andere tickets van {1}
+News from us ¦ Nieuws van ons
+The emails we send to all our clients ¦ De mails die wij aan al onze klanten sturen
+Notices and news - office closures, changes to our service. Each one has a link to stop them. ¦ Berichten en nieuws - sluitingsdagen, wijzigingen in onze dienstverlening. In elke mail staat een link om u af te melden.
+Invoices, quotes, receipts and statements go to {1}'s billing contacts - ask us if they should go somewhere else. ¦ Facturen, offertes, betaalbewijzen en overzichten gaan naar de factuurcontacten van {1} - laat het ons weten als ze ergens anders heen moeten.
+Save ¦ Opslaan
+Texts from us ¦ Sms'jes van ons
+Add your mobile above and you can choose to get texts about your tickets, visits and invoices. ¦ Voeg hierboven uw mobiele nummer toe om sms'jes over uw tickets, bezoeken en facturen te kunnen ontvangen.
+Text me about my tickets, visits and invoices ¦ Stuur mij sms'jes over mijn tickets, bezoeken en facturen
+To {1}, from {2}. Reply to a text about a ticket to add to it. Reply STOP to any text and they stop. Message and data rates may apply. ¦ Naar {1}, vanaf {2}. Beantwoord een sms over een ticket om iets toe te voegen. Antwoord STOP om geen sms'jes meer te krijgen. Er kunnen kosten in rekening worden gebracht.
+You replied STOP to our texts, so we send none. Turn this on to get them again. ¦ U heeft STOP geantwoord, dus wij sturen geen sms'jes. Zet dit aan om ze weer te krijgen.
+You sign in with your {1} account - it looks after your password and its own sign-in checks. ¦ U logt in met uw {1}-account - dat regelt uw wachtwoord en de inlogcontrole.
+There is no client portal sign-in for this contact. ¦ Dit contact kan niet inloggen in het klantportaal.
+Password ¦ Wachtwoord
+At least {1} characters ¦ Minimaal {1} tekens
+Your current password ¦ Uw huidige wachtwoord
+Change Password ¦ Wachtwoord wijzigen
+Two-step sign-in ¦ Inloggen in twee stappen
+Turn On ¦ Aanzetten
+Open an authenticator app on your phone - Microsoft or Google Authenticator, 1Password, Authy, Bitwarden - and add an account. ¦ Open een authenticator-app op uw telefoon - Microsoft of Google Authenticator, 1Password, Authy, Bitwarden - en voeg een account toe.
+Scan this code{1}: ¦ Scan deze code{1}:
+Can't scan it? Type this key in: ¦ Lukt scannen niet? Typ deze sleutel in:
+Enter the 6-digit code it shows: ¦ Vul de 6-cijferige code in die de app toont:
+Not Now ¦ Niet nu
+Signing in will ask for your password alone. ¦ Bij het inloggen wordt dan alleen uw wachtwoord gevraagd.
+Turn Off Two-step Sign-in ¦ Inloggen in twee stappen uitzetten
+{1} asks everyone to use it, so it stays on. Lost your phone? Ask us to reset it. ¦ {1} vraagt iedereen om dit te gebruiken, dus het blijft aan. Telefoon kwijt? Vraag ons om het te herstellen.
+Passkeys ¦ Passkeys
+Add ¦ Toevoegen
+Remove this passkey? ¦ Deze passkey verwijderen?
+Remove ¦ Verwijderen
+Your browser asks where to keep it - this device, your phone, a security key or your password manager - and for your fingerprint, face or PIN. ¦ Uw browser vraagt waar de passkey moet worden bewaard - dit apparaat, uw telefoon, een beveiligingssleutel of uw wachtwoordbeheerder - en om uw vingerafdruk, gezicht of pincode.
+Add Passkey ¦ Passkey toevoegen
+Forget Them ¦ Vergeten
+Phone PIN ¦ Telefonische pincode
+We ask for it to make sure it is really you when you call. {1} ¦ Als u belt, vragen wij hiernaar om zeker te weten dat u het bent. {1}
+At least 4 characters ¦ Minimaal 4 tekens
+Save PIN ¦ Pincode opslaan
+Recent sign-ins ¦ Recent ingelogd
+All your activity ¦ Al uw activiteit
+No sign-ins yet. ¦ Nog niet ingelogd.
+Somewhere you don't recognize? Change your password and let us know. ¦ Herkent u een locatie niet? Wijzig uw wachtwoord en laat het ons weten.
+All Quotes ¦ Alle offertes
+I have read this quote and accept it for ¦ Ik heb deze offerte gelezen en accepteer die namens
+, and agree to signing it electronically ¦ , en ga akkoord met elektronisch ondertekenen
+Up front ¦ Vooraf
+- today is the last day ¦ - vandaag is de laatste dag
+Updated quote for {1} ¦ Bijgewerkte offerte voor {1}
+We have invoiced it. ¦ Wij hebben de factuur gemaakt.
+We'll be in touch to get started. ¦ Wij nemen contact op om te beginnen.
+New quote instead of {1} ¦ Nieuwe offerte in plaats van {1}
+Question about quote {1} ¦ Vraag over offerte {1}
+Quote {1} ¦ Offerte {1}
+Quote total ¦ Totaal offerte
+Good until {1}{2}. Let us know whether to go ahead. ¦ Geldig tot {1}{2}. Laat ons weten of u akkoord gaat.
+Accept and Sign ¦ Accepteren en ondertekenen
+Decline ¦ Afwijzen
+This quote has run out ¦ Deze offerte is verlopen
+It was good until {1} - prices may have moved since. ¦ De offerte was geldig tot {1} - prijzen kunnen inmiddels gewijzigd zijn.
+Ask for an Updated Quote ¦ Bijgewerkte offerte aanvragen
+Accepted - thank you ¦ Geaccepteerd - dank u wel
+Signed by {1} {2}. ¦ Ondertekend door {1} op {2}.
+If something needs changing, let us know and we'll send a new one. ¦ Moet er iets anders? Laat het ons weten, dan sturen wij een nieuwe.
+Ask for a New Quote ¦ Nieuwe offerte aanvragen
+Purchase order ¦ Inkooporder
+Sent {1} ¦ Verstuurd {1}
+Need us to have a purchase order? Send the PDF here. ¦ Hoort er een inkooporder bij? Stuur de PDF hier.
+Drop PDFs here, or ¦ Sleep PDF's hierheen, of
+choose files ¦ kies bestanden
+Send ¦ Versturen
+Questions about this quote? ¦ Vragen over deze offerte?
+Accept and Sign {1} ¦ {1} accepteren en ondertekenen
+Close ¦ Sluiten
+Sign below to accept it - we'll be told straight away and be in touch to get started. ¦ Teken hieronder om te accepteren - wij krijgen direct bericht en nemen contact op om te beginnen.
+A note for us ¦ Opmerking voor ons
+Optional - a PO number, when to start, who to talk to ¦ Optioneel - een inkoopordernummer, wanneer te beginnen, wie de contactpersoon is
+Decline {1} ¦ {1} afwijzen
+We'll be told. If something needs changing, say what and we'll send a new quote. ¦ Wij krijgen bericht. Moet er iets anders? Geef dat aan, dan sturen wij een nieuwe offerte.
+What would change your mind? ¦ Wat zou u over de streep trekken?
+Optional - the price, the timing, what is missing ¦ Optioneel - de prijs, de planning, wat er ontbreekt
+Decline Quote ¦ Offerte afwijzen
+waiting for your answer ¦ wacht op uw antwoord
+What we have quoted you ¦ Wat wij u hebben aangeboden
+quotes ¦ offertes
+Nothing waiting for you ¦ Niets dat op u wacht
+When we send you a quote, it waits here for your answer. ¦ Als wij u een offerte sturen, wacht die hier op uw antwoord.
+No accepted quotes ¦ Geen geaccepteerde offertes
+No quotes yet ¦ Nog geen offertes
+Need something priced up? Raise a ticket and we will put a quote together. ¦ Wilt u een prijs weten? Maak een ticket aan en wij stellen een offerte op.
+Ask for a Quote ¦ Offerte aanvragen
+Quote request ¦ Offerteaanvraag
+Search quotes... ¦ Offertes zoeken...
+Search quotes ¦ Offertes zoeken
+Good until {1} ¦ Geldig tot {1}
+Ran out {1} ¦ Verlopen op {1}
++ {1} a month ¦ + {1} per maand
+That payment isn't here ¦ Deze betaling staat hier niet
+It may have been removed, or the link is not quite right. ¦ De betaling is misschien verwijderd, of de link klopt niet helemaal.
+All Payments ¦ Alle betalingen
+Payment received ¦ Betaling ontvangen
+Received from ¦ Ontvangen van
+Date ¦ Datum
+Paid by ¦ Betaald met
+Reference ¦ Referentie
+Still owed ¦ Nog open
+Thank you for your payment. {1} ¦ Dank u wel voor uw betaling. {1}
+It may have ended, or the link is not quite right. ¦ De factuur is misschien beëindigd, of de link klopt niet helemaal.
+None yet ¦ Nog geen
+The first one comes ¦ De eerste komt op
+Change to {1} ¦ Wijzigen naar {1}
+Each {1} ¦ Per {1}
+The next invoice comes {1}. ¦ De volgende factuur komt op {1}.
+Off - I'll pay each invoice ¦ Uit - ik betaal elke factuur zelf
+Pay with {1}{2} ¦ Betalen met {1}{2}
+Charged on each invoice's due date, with a receipt by email. ¦ Afgeschreven op de vervaldatum van elke factuur, met een betaalbewijs per mail.
+Each charge has a card fee added: {1}. ¦ Bij elke afschrijving komen kaartkosten: {1}.
+Add a card ¦ Voeg een kaart toe
+to have these paid automatically. ¦ om deze automatisch te laten betalen.
+Pay {1} now ¦ Betaal {1} nu
+Invoices from it ¦ Facturen hiervan
+Something to change? ¦ Iets wijzigen?
+No recurring invoices ¦ Geen terugkerende facturen
+Services billed each month, quarter or year show here. ¦ Diensten die per maand, kwartaal of jaar worden gefactureerd, ziet u hier.
+Autopay · ¦ Automatisch ·
+Autopay off ¦ Automatisch betalen uit
+What we bill you regularly ¦ Wat wij u regelmatig factureren
+Next invoice {1} ¦ Volgende factuur {1}
+To pay, use the payment details on each invoice. ¦ Gebruik voor de betaling de gegevens op elke factuur.
+Each card payment has a card fee added: ¦ Bij elke kaartbetaling komen kaartkosten:
+No cards saved ¦ Geen kaarten opgeslagen
+Save one to pay in a click, or to turn on autopay. ¦ Sla een kaart op om met één klik te betalen of om automatisch betalen aan te zetten.
+Autopay with this card stops - those invoices will need paying by hand. ¦ Automatisch betalen met deze kaart stopt - die facturen moet u dan zelf betalen.
+You can save it again any time. ¦ U kunt de kaart altijd opnieuw opslaan.
+Nothing to autopay ¦ Niets om automatisch te betalen
+Recurring invoices - monthly services and the like - can be paid automatically once you have one. ¦ Terugkerende facturen, zoals maandelijkse diensten, kunt u automatisch laten betalen zodra u er een heeft.
+Add a card to turn it on. ¦ Voeg een kaart toe om dit aan te zetten.
+Save a card to pay invoices in a click, and have recurring invoices paid on their own. ¦ Sla een kaart op om facturen met één klik te betalen en terugkerende facturen automatisch te laten betalen.
+Your cards ¦ Uw kaarten
+Expired {1} ¦ Verlopen {1}
+Expires {1} ¦ Verloopt {1}
+· Pays {1} recurring {2} automatically ¦ · Betaalt {1} terugkerende {2} automatisch
+Remove {1}? ¦ {1} verwijderen?
+Add a Card ¦ Kaart toevoegen
+By saving a card you agree {1} may charge it for invoices you pay with it, and for the recurring invoices you set to autopay.{2} ¦ Door een kaart op te slaan gaat u ermee akkoord dat {1} ervan mag afschrijven voor facturen die u ermee betaalt en voor terugkerende facturen met automatisch betalen.{2}
+Loading Stripe... ¦ Stripe laden...
+Stripe's form did not load - check your connection and reload the page. ¦ Het formulier van Stripe is niet geladen - controleer uw verbinding en laad de pagina opnieuw.
+By saving a card you agree {1} may charge it for invoices you pay with it, and for the recurring invoices you set to autopay.{2} Stripe keeps the card details, under its privacy policy and terms. ¦ Door een kaart op te slaan gaat u ermee akkoord dat {1} ervan mag afschrijven voor facturen die u ermee betaalt en voor terugkerende facturen met automatisch betalen.{2} Stripe bewaart de kaartgegevens volgens het eigen privacybeleid en de eigen voorwaarden.
+Autopay charges the card on each invoice's due date, and we email you a receipt every time.{1}{2} ¦ Automatisch betalen schrijft af op de vervaldatum van elke factuur, en u krijgt elke keer een betaalbewijs per mail.{1}{2}
+Autopay for this recurring invoice ¦ Automatisch betalen voor deze terugkerende factuur
+, all at once ¦ , alles tegelijk
+found for &ldquo; ¦ gevonden voor &ldquo;
+Nothing found for &ldquo; ¦ Niets gevonden voor &ldquo;
+What are you looking for? ¦ Waar bent u naar op zoek?
+Type a word or a ticket number - it looks through your tickets and what was said on them ¦ Typ een woord of ticketnummer - er wordt gezocht in uw tickets en de berichten daarin
+, your documents ¦ , uw documenten
+and our Help articles ¦ en onze hulpartikelen
+Type a word - it looks through ¦ Typ een woord - er wordt gezocht in
+your documents ¦ uw documenten
+our Help articles ¦ onze hulpartikelen
+Nothing found ¦ Niets gevonden
+Nothing mentions &ldquo; ¦ Niets gevonden met &ldquo;
+&rdquo;. Try another word - or ask us. ¦ &rdquo;. Probeer een ander woord - of vraag het ons.
+Search ¦ Zoeken
+Search everything... ¦ Overal zoeken...
+Search tickets, documents and help ¦ Tickets, documenten en hulp doorzoeken
+See all {1} ¦ Alle {1} bekijken
+Opened {1} ¦ Aangemaakt {1}
+That took a while - put your email address in again. ¦ Dat duurde even - vul uw e-mailadres opnieuw in.
+That is not an email address. ¦ Dat is geen e-mailadres.
+{1} | Create an account ¦ {1} | Account aanmaken
+Create an account ¦ Account aanmaken
+If ¦ Als
+can sign up here, a link to finish is on its way - it works for {1} hours. ¦ zich hier kan aanmelden, is er een link onderweg om dat af te ronden - die werkt {1} uur.
+Nothing after a few minutes? Check your junk mail - or ask whoever looks after IT at your company to invite you. ¦ Na een paar minuten nog niets? Kijk bij uw ongewenste mail - of vraag de IT-contactpersoon van uw bedrijf om u uit te nodigen.
+For the {1} client portal - where you raise and follow support tickets. Put in your work email address and we'll email you a link to finish. ¦ Voor het klantportaal van {1} - daar maakt en volgt u supporttickets. Vul uw zakelijke e-mailadres in, dan mailen wij u een link om de aanmelding af te ronden.
+Leave this empty ¦ Laat dit leeg
+Your work email address ¦ Uw zakelijke e-mailadres
+Have an account already? Sign in below - or choose Forgot password there. ¦ Heeft u al een account? Log hieronder in - of kies daar Wachtwoord vergeten.
+No invoices in the last 12 months ¦ Geen facturen in de laatste 12 maanden
+Nothing outstanding ¦ Niets openstaand
+{1} · as of {2} ¦ {1} · per {2}
+Total due ¦ Totaal te betalen
+Past due ¦ Over de vervaldatum
+How late ¦ Hoe laat
+Open invoices ¦ Open facturen
+Last 12 months ¦ Laatste 12 maanden
+Amount ¦ Bedrag
+Balance ¦ Saldo
+{1} {2} late ¦ {1} {2} te laat
+That ticket isn't here ¦ Dit ticket staat hier niet
+It may belong to someone else at your company, or the link is out of date. ¦ Het is misschien van een collega, of de link is verouderd.
+Your Tickets ¦ Uw tickets
+We need your go-ahead before we do this ¦ Wij hebben uw akkoord nodig voordat wij dit doen
+contact needs to approve this ¦ contact moet dit goedkeuren
+Reply - we are waiting on you ¦ Reageer - wij wachten op u
+Add a reply ¦ Reactie toevoegen
+We think this is fixed ¦ Wij denken dat dit is opgelost
+Close it if everything is working - or reopen it if it is not, and tell us what is still wrong. ¦ Sluit het ticket als alles werkt - of heropen het en vertel ons wat er nog mis is.
+How did we do? ¦ Hoe hebben wij het gedaan?
+One click tells us how this one went. ¦ Met één klik laat u weten hoe het ging.
+Not given ¦ Niet opgegeven
+{1} · opened {2} ¦ {1} · aangemaakt {2}
+by {1} ¦ door {1}
+Reply ¦ Reageren
+Is it fixed? ¦ Is het opgelost?
+We will mark it resolved - you can reopen it if it comes back. ¦ Wij zetten het op opgelost - u kunt het heropenen als het terugkomt.
+Yes, It Is Fixed ¦ Ja, het is opgelost
+It's Fixed ¦ Het is opgelost
+We'll reply by ¦ Wij reageren voor
+- within {1} of when it was raised. ¦ - binnen {1} na het aanmaken.
+Waiting for your approval ¦ Wacht op uw goedkeuring
+Approve this task? ¦ Deze taak goedkeuren?
+Approve ¦ Goedkeuren
+Write your reply ¦ Schrijf uw reactie
+Write a reply first. ¦ Schrijf eerst een reactie.
+Drop files here, or ¦ Sleep bestanden hierheen, of
+- screenshots, documents, error logs ¦ - schermafbeeldingen, documenten, foutmeldingen
+Send Reply ¦ Reactie versturen
+Close this ticket? ¦ Dit ticket sluiten?
+Glad it is sorted. You can raise a new ticket any time. ¦ Fijn dat het is opgelost. U kunt altijd een nieuw ticket aanmaken.
+Close It ¦ Sluiten
+Yes, Close It ¦ Ja, sluiten
+No, Reopen It ¦ Nee, heropenen
+Not Good ¦ Niet goed
+Good ¦ Goed
+Closed and rated {1} - thank you for the feedback. ¦ Gesloten en beoordeeld als {1} - bedankt voor uw feedback.
+Raise a New Ticket ¦ Nieuw ticket aanmaken
+Ticket ¦ Ticket
+Status ¦ Status
+Priority ¦ Prioriteit
+Category ¦ Categorie
+Raised by ¦ Aangemaakt door
+Working on it ¦ In behandeling bij
+Device ¦ Apparaat
+Tasks ¦ Taken
+{1} of {2} done ¦ {1} van {2} klaar
+Opened ¦ Aangemaakt
+Last update ¦ Laatst bijgewerkt
+Request details ¦ Gegevens van de aanvraag
+Whenever you can get to it ¦ Wanneer het u uitkomt
+It is getting in the way ¦ Ik heb er last van
+It is stopping my work ¦ Ik kan niet werken
+It is stopping everyone ¦ Niemand kan werken
+That form isn't here ¦ Dit formulier staat hier niet
+It may have been taken down, or it is not one for you. Tell us what you need instead. ¦ Het is misschien verwijderd, of niet voor u bedoeld. Vertel ons wat u nodig heeft.
+- yours ¦ - van u
+- a reply ¦ - een reactie
+What do you need? ¦ Waarmee kunnen wij helpen?
+Something not working? Tell us what is wrong and we will get on it. ¦ Werkt er iets niet? Vertel ons wat er mis is en wij gaan ermee aan de slag.
+Or ask for something ¦ Of vraag iets aan
+Which device? ¦ Welk apparaat?
+None, or not sure ¦ Geen, of weet ik niet
+Anything else we should know? ¦ Moeten wij nog iets weten?
+Optional ¦ Optioneel
+Send Request ¦ Aanvraag versturen
+Tell us what is wrong and we will get on it. ¦ Vertel ons wat er mis is en wij gaan ermee aan de slag.
+Subject ¦ Onderwerp
+In a few words - &quot;Outlook keeps asking for my password&quot; ¦ In een paar woorden - &quot;Outlook blijft om mijn wachtwoord vragen&quot;
+These might help ¦ Misschien helpt dit
+What is happening? ¦ Wat is er aan de hand?
+What you were doing, any error message, and when it started ¦ Wat u aan het doen was, een eventuele foutmelding en wanneer het begon
+Tell us what is happening. ¦ Vertel ons wat er aan de hand is.
+How much is it getting in the way? ¦ Hoeveel last heeft u ervan?
+What is it about? ¦ Waar gaat het over?
+Not sure ¦ Weet ik niet
+Screenshots or files ¦ Schermafbeeldingen of bestanden
+Send Ticket ¦ Ticket versturen
+Attachment not found ¦ Bijlage niet gevonden
+Nothing is being worked on right now. ¦ Er is nu niets in behandeling.
+Nothing waiting on you ¦ Niets dat op u wacht
+When we need something from you, the ticket shows here. ¦ Als wij iets van u nodig hebben, ziet u het ticket hier.
+Nothing to confirm ¦ Niets te bevestigen
+Tickets we have resolved wait here for you to close or reopen. ¦ Tickets die wij hebben opgelost, wachten hier tot u ze sluit of heropent.
+No closed tickets ¦ Geen gesloten tickets
+No tickets yet ¦ Nog geen tickets
+Everyone at ¦ Iedereen bij
+The ones you raised ¦ De tickets die u heeft aangemaakt
+tickets ¦ tickets
+&rdquo; in its subject or number. ¦ &rdquo; in onderwerp of nummer.
+Whose tickets ¦ Wiens tickets
+Everyone ¦ Iedereen
+Search tickets... ¦ Tickets zoeken...
+Search tickets ¦ Tickets zoeken
+Subject or number ¦ Onderwerp of nummer
+Ticket status ¦ Ticketstatus
+Invoices to Pay ¦ Te betalen facturen
+Your Payments ¦ Uw betalingen
+Continue to Pay ¦ Verder naar betalen
+Tick what to pay - it goes through as one card payment. ¦ Vink aan wat u wilt betalen - het wordt één kaartbetaling.
+Still to pay ¦ Nog te betalen
+View ¦ Bekijken
+Pay with ¦ Betalen met
+A new card ¦ Een nieuwe kaart
+Enter the card on the next page ¦ Vul de kaart in op de volgende pagina
+Card payments are limited to under {1} at a time - untick some invoices, or pay another way. ¦ Kaartbetalingen kunnen tot {1} per keer - vink facturen uit, of betaal op een andere manier.
+Paying by card adds a card fee: {1}. It goes on each invoice as a line. ¦ Bij betalen met een kaart komen kaartkosten: {1}. Die komen als regel op elke factuur.
+Paid securely through Stripe - your card details never reach us. ¦ Veilig betalen via Stripe - uw kaartgegevens komen nooit bij ons.
+Add Them ¦ Toevoegen
+It is also the address they sign in with. ¦ Dit is ook het adres om mee in te loggen.
+Sees and pays invoices, quotes and statements, and gets the billing emails ¦ Ziet en betaalt facturen, offertes en overzichten, en krijgt de mails over facturatie
+Sees every ticket at {1}, and the devices, licenses and documents ¦ Ziet alle tickets van {1}, en de apparaten, licenties en documenten
+Give them portal access and email an invite ¦ Toegang tot het portaal geven en een uitnodiging mailen
+So they can raise and follow tickets here themselves ¦ Zodat de persoon hier zelf tickets kan aanmaken en volgen
+How they sign in ¦ Manier van inloggen
+Email ¦ E-mail
+Phone ¦ Telefoon
+Mobile ¦ Mobiel
+Title ¦ Functie
+Department ¦ Afdeling
+Location ¦ Locatie
+Powered by ITFlow ¦ Powered by ITFlow
+. Billing is hidden, as your role doesn't see it ¦ . Facturatie is verborgen, omdat uw rol die niet mag zien
+{1} | Client Portal ¦ {1} | Klantportaal
+- read only{1} ¦ - alleen lezen{1}
+Exit ¦ Verlaten
+Portal ¦ Portaal
+Home ¦ Start
+Search... ¦ Zoeken...
+Activity ¦ Activiteit
+Exit View ¦ Weergave verlaten
+Sign Out ¦ Uitloggen
+New ¦ Nieuw
+Menu ¦ Menu
+Tickets, documents and help ¦ Tickets, documenten en hulp
+What happens next ¦ Wat gebeurt er hierna
+We get your ticket straight away and pick it up. ¦ Wij krijgen uw ticket direct binnen en pakken het op.
+You hear from us by email, and every reply shows on the ticket here. ¦ U hoort van ons per mail, en elke reactie staat hier bij het ticket.
+Answer us by replying to the email or on the ticket - whichever is easier. ¦ Reageer door de mail te beantwoorden of hier op het ticket - wat u het makkelijkst vindt.
+When it is done we mark it resolved, and you close it - or reopen it if it is not. ¦ Als het klaar is, zetten wij het op opgelost en sluit u het - of u heropent het als het nog niet werkt.
+How soon we reply ¦ Hoe snel wij reageren
+Stopping everyone? ¦ Kan niemand werken?
+Call us as well: ¦ Bel ons ook:

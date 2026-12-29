@@ -1,0 +1,17 @@
+{
+    "M j, Y": "d-m-Y",
+    "M j": "d-m",
+    "M j, Y g:i A": "d-m-Y H:i",
+    "M j, Y g:i:s A": "d-m-Y H:i:s",
+    "M j, Y · g:i A": "d-m-Y · H:i",
+    "M j, g:i A": "d-m H:i",
+    "D, M j, Y g:i A": "d-m-Y H:i",
+    "D, M j, g:i A": "d-m H:i",
+    "D, M j, Y": "d-m-Y",
+    "D, M j, ": "d-m ",
+    "l, M j, Y, g:i A": "d-m-Y H:i",
+    "l, M j": "d-m",
+    "D ": "d-m ",
+    "g:i A": "H:i",
+    "g:i": "H:i"
+}

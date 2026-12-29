@@ -1,0 +1,396 @@
+{1} wrote ¦ {1} schreef
+Or copy this into your browser: ¦ Of kopieer dit naar uw browser:
+- see the ticket ¦ - bekijk het ticket
+Earlier messages ¦ Eerdere berichten
+[A picture] ¦ [Een afbeelding]
+[{1} pictures] ¦ [{1} afbeeldingen]
+You received this as a contact for ¦ U ontvangt dit als contact voor
+with {1}. ¦ bij {1}.
+We have opened a ticket for you ¦ Wij hebben een ticket voor u aangemaakt
+We have your email ¦ Wij hebben uw mail ontvangen
+A scheduled ticket was opened for you ¦ Er is een gepland ticket voor u aangemaakt
+To answer, just reply to this email. ¦ Beantwoord deze mail om te reageren.
+Your ticket is resolved ¦ Uw ticket is opgelost
+Your ticket is closed ¦ Uw ticket is gesloten
+Need more help with this? Raise a new ticket - a reply to this email isn't acted on, as the ticket is closed. ¦ Heeft u hier nog hulp bij nodig? Maak een nieuw ticket aan - een antwoord op deze mail wordt niet behandeld, omdat het ticket gesloten is.
+You were added to a ticket ¦ U bent toegevoegd aan een ticket
+Your approval is needed ¦ Uw goedkeuring is nodig
+Want to know more first? Just reply to this email. ¦ Wilt u eerst meer weten? Beantwoord dan deze mail.
+Your ticket is booked in ¦ Uw ticket is ingepland
+The booked work is cancelled ¦ Het geplande werk is geannuleerd
+That ticket is closed ¦ Dit ticket is gesloten
+We have opened ticket [Ticket] for you. We will keep you posted here - to add anything, just reply to this email. ¦ Wij hebben ticket [Ticket] voor u aangemaakt. Wij houden u hier op de hoogte - beantwoord deze mail om iets toe te voegen.
+Thank you - it is ticket [Ticket] now, and we will reply to you here. To add anything, just reply to this email. ¦ Dank u wel - uw mail is nu ticket [Ticket] en u krijgt hier antwoord. Beantwoord deze mail om iets toe te voegen.
+Ticket [Ticket] was opened for you, as scheduled. We will keep you posted here - to add anything, just reply to this email. ¦ Ticket [Ticket] is volgens planning voor u aangemaakt. Wij houden u hier op de hoogte - beantwoord deze mail om iets toe te voegen.
+There is a new reply on your ticket [Ticket]. ¦ Er is een nieuwe reactie op uw ticket [Ticket].
+Ticket [Ticket] is closed. We hope it was sorted the way you wanted. ¦ Ticket [Ticket] is gesloten. Wij hopen dat het naar wens is opgelost.
+[By] replied on ticket [Ticket]. ¦ [By] heeft gereageerd op ticket [Ticket].
+[By] added you to ticket [Ticket] for [Client], so you will get its updates. To add anything, just reply to this email. ¦ [By] heeft u toegevoegd aan ticket [Ticket] voor [Client], dus u krijgt de updates. Beantwoord deze mail om iets toe te voegen.
+New ticket at [Client] ¦ Nieuw ticket bij [Client]
+[Raised By] raised a ticket at [Client]. ¦ [Raised By] heeft een ticket aangemaakt bij [Client].
+[By] needs your approval for a task on ticket [Ticket] before the work goes ahead. ¦ [By] heeft uw goedkeuring nodig voor een taak op ticket [Ticket] voordat het werk begint.
+We have booked the work on ticket [Ticket] for [When]. The calendar file with this email adds it to your calendar. ¦ Wij hebben het werk voor ticket [Ticket] ingepland op [When]. Met het agendabestand bij deze mail zet u het in uw agenda.
+The work booked on ticket [Ticket] is cancelled - the calendar file with this email takes it out of your calendar. We will be in touch to book it again. ¦ Het geplande werk voor ticket [Ticket] is geannuleerd - het agendabestand bij deze mail haalt het uit uw agenda. Wij nemen contact op om het opnieuw in te plannen.
+You received this email as a billing contact for {1} with ¦ U ontvangt deze mail als factuurcontact van {1} bij
+Questions? Reply to this email ¦ Vragen? Beantwoord deze mail
+or call us on ¦ of bel ons op
+View and pay invoice ¦ Factuur bekijken en betalen
+View invoice ¦ Factuur bekijken
+Receipt for invoice {1} from {2} ¦ Betaalbewijs voor factuur {1} van {2}
+Invoice {1} is paid ¦ Factuur {1} is betaald
+Thank you - invoice ¦ Dank u wel - factuur
+for "{1}" ¦ voor "{1}"
+is paid in full. ¦ is volledig betaald.
+Please keep this email for your records. You can download the invoice as a PDF from its page. ¦ Bewaar deze mail voor uw administratie. U kunt de factuur als PDF downloaden vanaf de factuurpagina.
+Autopay charges it to {1} on {2} ¦ Het bedrag wordt automatisch afgeschreven van {1} op {2}
+. There's nothing for you to do. ¦ . U hoeft niets te doen.
+It's paid automatically by {1} on {2}. There's nothing for you to do. ¦ Dit wordt automatisch betaald met {1} op {2}. U hoeft niets te doen.
+Balance due ¦ Openstaand bedrag
+Reminder: invoice {1} is due ¦ Herinnering: factuur {1} vervalt op
+A friendly reminder that invoice {1} ¦ Een vriendelijke herinnering: factuur {1}
+is due on ¦ vervalt op
+, with {1} to pay. ¦ , met {1} te betalen.
+Reminder: invoice {1} is due today ¦ Herinnering: factuur {1} vervalt vandaag
+is due today, with {1} to pay. ¦ vervalt vandaag, met {1} te betalen.
+Overdue: invoice {1} is {2} day ¦ Te laat: factuur {1} is {2} dag
+past due ¦ over de vervaldatum
+was due on ¦ is vervallen op
+and {1} is still outstanding. Please arrange payment as soon as you can. ¦ en er staat nog {1} open. Wilt u dit zo snel mogelijk betalen?
+{1} day ¦ {1} dag
+Payment reminder ¦ Betalingsherinnering
+Invoice {1} - {2} ¦ Factuur {1} - {2}
+If you have already paid, thank you, and please disregard this reminder. {1} ¦ Heeft u al betaald? Dan bedanken wij u en kunt u deze herinnering negeren. {1}
+Paid automatically ¦ Automatisch betaald
+Invoice {1} from {2} ¦ Factuur {1} van {2}
+Here is your invoice ¦ Hierbij ontvangt u uw factuur
+You're emailed a receipt once it's charged. To pay it yourself before then, open the invoice - autopay only charges what's still owed. You can download it as a PDF there too. ¦ Na de afschrijving krijgt u een betaalbewijs per mail. Wilt u eerder zelf betalen? Open dan de factuur - alleen wat nog openstaat wordt afgeschreven. U kunt daar ook de PDF downloaden.
+You can download it as a PDF from the invoice page. ¦ U kunt de PDF downloaden vanaf de factuurpagina.
+Payment is due by ¦ Betaal uiterlijk op
+You can pay online by card from the invoice page, and download it as a PDF. ¦ Op de factuurpagina kunt u online met een kaart betalen en de PDF downloaden.
+the invoice for "{1}" ¦ de factuur voor "{1}"
+the invoice from {1} ¦ de factuur van {1}
+Set up autopay once, and {1} each {2} is charged to your card on its due date - no paying each one by hand. It takes a minute, with no sign-in. ¦ Stel automatisch betalen één keer in, dan wordt {1} per {2} op de vervaldatum van uw kaart afgeschreven - u hoeft niet meer elke factuur zelf te betalen. Het duurt een minuut, zonder inloggen.
+This invoice is included, on ¦ Deze factuur valt er ook onder, op
+To change the card or turn autopay off later, ¦ Wilt u later de kaart wijzigen of automatisch betalen uitzetten,
+sign in to the client portal or ask us. ¦ log dan in op het klantportaal of vraag het ons.
+just ask us. ¦ vraag het ons dan.
+The first charge is invoice ¦ De eerste afschrijving is factuur
+, on its due date, ¦ , op de vervaldatum
+isn't charged by autopay - pay it as usual if it is still owed. Autopay starts with the next one. ¦ wordt niet automatisch betaald - betaal die zoals u gewend bent als die nog openstaat. Automatisch betalen begint bij de volgende.
+Autopay is on for ¦ Automatisch betalen staat aan voor
+Each invoice is charged to {1} on its due date ¦ Elke factuur wordt op de vervaldatum afgeschreven van {1}
+Thank you - from now on, each invoice from recurring invoice {1} is charged to {2} on its due date, and a receipt is emailed each time. {3} ¦ Dank u wel - voortaan wordt elke factuur van terugkerende factuur {1} op de vervaldatum afgeschreven van {2}. U krijgt elke keer een betaalbewijs per mail. {3}
+Your card details are kept by Stripe, our payment processor - not by us. ¦ Uw kaartgegevens worden bewaard door Stripe, onze betaalverwerker - niet door ons.
+You received this email because you set up autopay for ¦ U ontvangt deze mail omdat u automatisch betalen heeft ingesteld voor
+Quote {1} from ¦ Offerte {1} van
+Thank you for the opportunity. Here is our quote ¦ Dank u wel voor uw aanvraag. Hierbij onze offerte
+, valid until ¦ , geldig tot
+View and sign quote ¦ Offerte bekijken en ondertekenen
+You can sign it to accept it, or decline it, online, and download it as a PDF. Questions? Reply to this email. ¦ U kunt de offerte online ondertekenen of afwijzen, en als PDF downloaden. Vragen? Beantwoord deze mail.
+Invoice balance ¦ Openstaand op factuur
+Payment received for invoice {1} ¦ Betaling ontvangen voor factuur {1}
+Thank you for your payment ¦ Dank u wel voor uw betaling
+We have received your payment of ¦ Wij hebben uw betaling ontvangen van
+for invoice {1}. ¦ voor factuur {1}.
+Please keep this email as your receipt. ¦ Bewaar deze mail als betaalbewijs.
+Payment received - ¦ Betaling ontvangen -
+and applied it to these invoices. ¦ en verwerkt op deze facturen.
+Payment method saved ¦ Betaalmethode opgeslagen
+Payment method ¦ Betaalmethode
+Your card is saved for future invoices ¦ Uw kaart is opgeslagen voor toekomstige facturen
+Your payment method is saved ¦ Uw betaalmethode is opgeslagen
+Your payment details are stored securely with Stripe, our payment processor, and you authorized us to bill this card automatically for future invoices. ¦ Uw betaalgegevens zijn veilig opgeslagen bij Stripe, onze betaalverwerker. U heeft ons toestemming gegeven om toekomstige facturen automatisch van deze kaart af te schrijven.
+You can change or remove it at any time in the client portal. ¦ U kunt dit altijd wijzigen of verwijderen in het klantportaal.
+Thank you for your business! ¦ Bedankt voor uw vertrouwen!
+Your card on file expires at the end of {1} ¦ Uw opgeslagen kaart verloopt eind {1}
+Your card on file expires soon ¦ Uw opgeslagen kaart verloopt binnenkort
+expires at the end of {1} ¦ verloopt eind {1}
+Your card on file expires this month ¦ Uw opgeslagen kaart verloopt deze maand
+expires at the end of this month ¦ verloopt aan het einde van deze maand
+Your card on file has expired ¦ Uw opgeslagen kaart is verlopen
+expired at the end of {1} ¦ is verlopen eind {1}
+Add your new card so autopay keeps paying {1} ¦ Voeg uw nieuwe kaart toe zodat automatisch betalen blijft werken voor {1}
+The {1} that autopay charges for {2} {3}. ¦ De {1} waarmee {2} automatisch worden betaald, {3}.
+Autopay can't charge it now, so add the card you use today ¦ Automatisch betalen lukt nu niet, dus voeg uw huidige kaart toe
+Add your new card before then and autopay carries on as it is ¦ Voeg uw nieuwe kaart voor die tijd toe, dan gaat automatisch betalen gewoon door
+- it takes a minute, with no sign-in. ¦ - het duurt een minuut, zonder inloggen.
+Add your new card ¦ Voeg uw nieuwe kaart toe
+Your card goes straight to Stripe, our payment processor - we never see its number. If your bank has sent you a new card, it may update it with Stripe for you, and you won't hear about it from us again. ¦ Uw kaart gaat rechtstreeks naar Stripe, onze betaalverwerker - wij zien het nummer nooit. Als uw bank u een nieuwe kaart heeft gestuurd, werkt de bank die misschien zelf bij Stripe bij. U hoort hier dan niets meer over van ons.
+Your card for autopay is updated ¦ Uw kaart voor automatisch betalen is bijgewerkt
+Autopay now charges {1} ¦ Automatisch betalen gebruikt nu {1}
+Thank you - from now on, autopay charges {1} for each invoice from ¦ Dank u wel - voortaan wordt {1} gebruikt voor elke factuur van
+on its due date, and a receipt is emailed each time. ¦ op de vervaldatum. U krijgt elke keer een betaalbewijs per mail.
+You received this email because you updated the card ¦ U ontvangt deze mail omdat u de kaart heeft bijgewerkt waarmee
+Statement from ¦ Rekeningoverzicht van
+Your account statement ¦ Uw rekeningoverzicht
+Here is your statement for ¦ Hierbij uw overzicht voor
+Open an invoice to view ¦ Open een factuur om die te bekijken
+Open an invoice below to view ¦ Open hieronder een factuur om die te bekijken
+or pay ¦ of te betalen
+Nothing is owed - thank you. ¦ Er staat niets open - dank u wel.
+Questions about your account? Reply to this email ¦ Vragen over uw overzicht? Beantwoord deze mail
+Overdue: {1} invoices are past due, {2} in all ¦ Te laat: {1} facturen zijn over de vervaldatum, samen {2}
+{1} invoices past due ¦ {1} facturen over de vervaldatum
+{1} invoices for ¦ {1} facturen voor
+are past due, with {1} still outstanding - the oldest by {2} day ¦ zijn over de vervaldatum. Er staat nog {1} open - de oudste is {2} dag
+. Please arrange payment as soon as you can. Open an invoice below to view ¦ te laat. Wilt u dit zo snel mogelijk betalen? Open hieronder een factuur om die te bekijken
+If you have already paid, thank you, and please disregard this reminder. Questions? Reply to this email ¦ Heeft u al betaald? Dan bedanken wij u en kunt u deze herinnering negeren. Vragen? Beantwoord deze mail
+You received this because of a change to your client portal account. If it was not you, reply to this email straight away. ¦ U ontvangt dit vanwege een wijziging van uw account voor het klantportaal. Was u dit niet? Beantwoord deze mail dan direct.
+Your {1} client portal password was changed ¦ Uw wachtwoord voor het klantportaal van {1} is gewijzigd
+The password for your {1} client portal account was just changed from Your account. ¦ Het wachtwoord van uw account voor het klantportaal van {1} is zojuist gewijzigd via Uw account.
+If that was you, there is nothing more to do. ¦ Was u dit zelf? Dan hoeft u niets te doen.
+The password for your {1} client portal account ({2}) was just set from an emailed link. ¦ Het wachtwoord van uw account voor het klantportaal van {1} ({2}) is zojuist ingesteld via een gemailde link.
+Two-step sign-in is on for your client portal account ¦ Inloggen in twee stappen staat aan voor uw klantportaal
+Signing in to the {1} client portal now asks for a code from your authenticator app, as well as your password. ¦ Bij het inloggen op het klantportaal van {1} wordt nu naast uw wachtwoord ook een code uit uw authenticator-app gevraagd.
+Lost your phone? Ask us and we will reset it. ¦ Telefoon kwijt? Vraag het ons, dan herstellen wij het.
+Two-step sign-in is off for your client portal account ¦ Inloggen in twee stappen staat uit voor uw klantportaal
+Signing in to the {1} client portal now asks for your password alone. ¦ Bij het inloggen op het klantportaal van {1} wordt nu alleen uw wachtwoord gevraagd.
+You can turn two-step sign-in back on from Your account. ¦ U kunt inloggen in twee stappen weer aanzetten via Uw account.
+Two-step sign-in was turned off for your client portal account ¦ Inloggen in twee stappen is uitgezet voor uw klantportaal
+We turned off two-step sign-in for your client portal account, and took away any passkeys, so it asks only for your password now. ¦ Wij hebben inloggen in twee stappen voor uw klantportaal uitgezet en eventuele passkeys verwijderd. U logt nu alleen met uw wachtwoord in.
+You can turn it back on, and add passkeys again, from Your account in the portal. ¦ U kunt het weer aanzetten en opnieuw passkeys toevoegen via Uw account in het portaal.
+A passkey was added to your client portal account ¦ Er is een passkey toegevoegd aan uw klantportaal
+A passkey was just added to your {1} client portal account, from Your account - it signs you in without your password. ¦ Er is zojuist via Uw account een passkey toegevoegd aan uw account voor het klantportaal van {1} - hiermee logt u in zonder wachtwoord.
+If that was you, there is nothing more to do. If it wasn't, change your password and remove the passkey from Your account. ¦ Was u dit zelf? Dan hoeft u niets te doen. Zo niet, wijzig dan uw wachtwoord en verwijder de passkey via Uw account.
+A passkey was removed from your client portal account ¦ Er is een passkey verwijderd uit uw klantportaal
+A passkey was just removed from your {1} client portal account, from Your account - it no longer signs you in. ¦ Er is zojuist via Uw account een passkey verwijderd uit uw account voor het klantportaal van {1} - u kunt er niet meer mee inloggen.
+Set a password with the button below, then sign in with this email address. ¦ Stel met de knop hieronder een wachtwoord in en log daarna in met dit e-mailadres.
+The link works once, for ¦ De link werkt één keer, gedurende
+days. After that, choose Forgot password on the sign-in page. ¦ dagen. Kies daarna Wachtwoord vergeten op de inlogpagina.
+Questions? Reply to this email. ¦ Vragen? Beantwoord deze mail.
+You received this because {1} added you to the {2} client portal. ¦ U ontvangt dit omdat {1} u heeft toegevoegd aan het klantportaal van {2}.
+Your {1} client portal ¦ Uw klantportaal van {1}
+Your access to the {1} client portal ¦ Uw toegang tot het klantportaal van {1}
+{1} has ¦ {1} heeft
+We have ¦ Wij hebben
+given you access to the {1} client portal for ¦ u toegang gegeven tot het klantportaal van {1} voor
+- where you can raise and follow support tickets. ¦ - daar kunt u supporttickets aanmaken en volgen.
+and your email password - the one for your mailbox. ¦ en uw e-mailwachtwoord - dat van uw mailbox.
+Sign in with your ¦ Log in met uw
+account - choose its button on the sign-in page. ¦ -account - kies de knop op de inlogpagina.
+You received this because someone asked to reset the password for this client portal account. ¦ U ontvangt dit omdat iemand heeft gevraagd het wachtwoord van dit account te herstellen.
+Reset your {1} client portal password ¦ Herstel uw wachtwoord voor het klantportaal van {1}
+A link to choose a new password ¦ Een link om een nieuw wachtwoord te kiezen
+Someone - probably you - asked to reset the password for your {1} client portal account. ¦ Iemand - waarschijnlijk u - heeft gevraagd om uw wachtwoord voor het klantportaal van {1} te herstellen.
+Choose a new one with the button below. ¦ Kies een nieuw wachtwoord met de knop hieronder.
+Set a new password ¦ Nieuw wachtwoord instellen
+The link works once, for the next ¦ De link werkt één keer, de komende
+minutes. If you did not ask for it, ignore this email - your password stays as it is. ¦ minuten. Heeft u dit niet aangevraagd? Negeer deze mail dan - uw wachtwoord blijft hetzelfde.
+Finish signing up for the {1} client portal ¦ Rond uw aanmelding voor het klantportaal van {1} af
+One more step to your client portal account ¦ Nog één stap tot uw account voor het klantportaal
+Someone - probably you - asked to sign up for the {1} client portal with this address, for {2}. ¦ Iemand - waarschijnlijk u - wil zich met dit adres aanmelden voor het klantportaal van {1}, voor {2}.
+Finish with the button below - you choose your password there. ¦ Rond het af met de knop hieronder - daar kiest u uw wachtwoord.
+hours. If you did not ask for it, ignore this email - nothing is set up unless the link is used. ¦ uur. Heeft u dit niet aangevraagd? Negeer deze mail dan - er wordt niets ingesteld als de link niet wordt gebruikt.
+You received this because someone asked to sign up for the client portal with this address. ¦ U ontvangt dit omdat iemand zich met dit adres wil aanmelden voor het klantportaal.
+{1} invited you ¦ {1} heeft u uitgenodigd
+You are invited ¦ U bent uitgenodigd
+to the {1} client portal ¦ voor het klantportaal van {1}
+Join {1} on the {2} client portal ¦ Meld u aan voor {1} op het klantportaal van {2}
+invited you to the {1} client portal for {2} - where you can raise and follow support tickets. ¦ u uitgenodigd voor het klantportaal van {1} voor {2} - daar kunt u supporttickets aanmaken en volgen.
+Accept with the button below - you put in your name and choose a password there. It takes a minute. ¦ Accepteer met de knop hieronder - daar vult u uw naam in en kiest u een wachtwoord. Het duurt een minuut.
+Accept the invite ¦ Uitnodiging accepteren
+The invite works for ¦ De uitnodiging werkt
+days. If you were not expecting it, you can ignore this email. ¦ dagen. Verwachtte u dit niet? Dan kunt u deze mail negeren.
+You received this because {1} invited this address to the {2} client portal. ¦ U ontvangt dit omdat {1} dit adres heeft uitgenodigd voor het klantportaal van {2}.
+that's you ¦ dat bent u zelf
+already signs in ¦ kan al inloggen
+an agent signs in with it ¦ een medewerker van ons logt hiermee in
+it signs in to another client portal account ¦ hoort bij een ander account in het klantportaal
+a primary contact - ask us ¦ een hoofdcontact - vraag het ons
+the email could not be sent ¦ de mail kon niet worden verstuurd
+Ran out ¦ Verlopen
+The link ran out on ¦ De link is verlopen op
+- send it again for a new one ¦ - stuur opnieuw voor een nieuwe
+Waiting ¦ In afwachting
+The link works for ¦ De link werkt nog
+less than a day ¦ minder dan een dag
+Put in your name. ¦ Vul uw naam in.
+This address already has a client portal account - sign in with it, or choose Forgot password on the sign-in page. ¦ Dit adres heeft al een account voor het klantportaal - log in, of kies Wachtwoord vergeten op de inlogpagina.
+This address signs in to another account here, so it can't be used for the client portal too - ask us about it. ¦ Dit adres hoort bij een ander account en kan niet ook voor het klantportaal worden gebruikt - vraag het ons.
+This address can't sign up - ask your company's primary contact or us to give you access. ¦ Dit adres kan zich niet aanmelden - vraag het hoofdcontact van uw bedrijf of ons om toegang.
+Signing up has been turned off for ¦ Aanmelden is uitgezet voor
+- ask your company's primary contact or us to invite you. ¦ - vraag het hoofdcontact van uw bedrijf of ons om u uit te nodigen.
+That link has been used already. ¦ Deze link is al gebruikt.
+You received this because you are the primary contact for ¦ U ontvangt dit omdat u het hoofdcontact bent van
+in the client portal. ¦ in het klantportaal.
+{1} joined the {2} client portal ¦ {1} heeft zich aangemeld voor het klantportaal van {2}
+{1} signed up with their work email ¦ {1} heeft zich aangemeld met het zakelijke e-mailadres
+{1} joined the client portal ¦ {1} heeft zich aangemeld voor het klantportaal
+{1} signed up for the {2} client portal for ¦ {1} heeft zich aangemeld voor het klantportaal van {2} voor
+with their work email address. They see the tickets they raise. ¦ met het zakelijke e-mailadres. Deze persoon ziet alleen de eigen tickets.
+If they should not have access, turn it off from their page under Contacts. ¦ Hoort deze persoon geen toegang te hebben? Zet die dan uit bij Contacten.
+See them ¦ Bekijken
+You received this because you invited ¦ U ontvangt dit omdat u een uitnodiging stuurde aan
+to the client portal. ¦ voor het klantportaal.
+{1} accepted your invite ¦ {1} heeft uw uitnodiging geaccepteerd
+{1} can sign in to the client portal now ¦ {1} kan nu inloggen op het klantportaal
+{1} has joined the {2} client portal for ¦ {1} heeft zich aangemeld voor het klantportaal van {2} voor
+and can sign in now. ¦ en kan nu inloggen.
+You received this because someone tried to sign up for the client portal with this address. ¦ U ontvangt dit omdat iemand zich met dit adres probeerde aan te melden voor het klantportaal.
+You already have a {1} client portal account ¦ U heeft al een account voor het klantportaal van {1}
+Sign in with the account you have ¦ Log in met uw bestaande account
+Someone - probably you - tried to sign up for the {1} client portal with this address, but it has an account already. ¦ Iemand - waarschijnlijk u - probeerde zich met dit adres aan te melden voor het klantportaal van {1}, maar er is al een account.
+Forgot your password? Choose a new one with the button below. ¦ Wachtwoord vergeten? Kies een nieuw wachtwoord met de knop hieronder.
+minutes. If you did not ask, ignore this email - your account stays as it is. ¦ minuten. Was u dit niet? Negeer deze mail dan - uw account blijft hetzelfde.
+If you did not ask, ignore this email - your account stays as it is. ¦ Was u dit niet? Negeer deze mail dan - uw account blijft hetzelfde.
+Every email ¦ Alle mails
+When a ticket is raised for you, every reply and update, when it is fixed and when it is closed ¦ Als er een ticket voor u wordt aangemaakt, bij elke reactie en update, en als het is opgelost en gesloten
+Replies and fixes only ¦ Alleen reacties en oplossingen
+Our replies and when it is fixed - not the emails saying a ticket was raised or closed ¦ Onze reacties en als het is opgelost - niet de mails dat een ticket is aangemaakt of gesloten
+Only the tickets I am on ¦ Alleen tickets waar ik bij betrokken ben
+Nothing about tickets other people raise ¦ Niets over tickets van anderen
+New tickets ¦ Nieuwe tickets
+An email when anyone raises one - in the portal, by email or by calling us ¦ Een mail als iemand een ticket aanmaakt - in het portaal, per mail of door ons te bellen
+New tickets and every update ¦ Nieuwe tickets en elke update
+As if you were copied in on all of them ¦ Alsof u bij alle tickets in cc staat
+Notice ¦ Mededeling
+Heads up ¦ Let op
+Urgent ¦ Dringend
+{1} is asking for a login - ¦ {1} vraagt om inloggegevens -
+Login request ¦ Verzoek om inloggegevens
+Please send us a login ¦ Stuur ons inloggegevens
+{1} is asking you for {2} ¦ {1} vraagt u om {2}
+{1} is asking you for {2}. Use the secure link below rather than email - what you type is encrypted and goes straight to us. ¦ {1} vraagt u om {2}. Gebruik de beveiligde link hieronder in plaats van mail - wat u invult wordt versleuteld en gaat direct naar ons.
+Once, until {1} ¦ Eén keer, tot {1}
+Send it securely ¦ Veilig versturen
+sent you ¦ stuurde u
+- secure link ¦ - beveiligde link
+Secure link ¦ Beveiligde link
+Login details for you ¦ Inloggegevens voor u
+Your IT documentation ¦ Uw IT-documentatie
+Something to open securely ¦ Iets om veilig te openen
+Until {1} ¦ Tot {1}
+, once ¦ , één keer
+, {1} times ¦ , {1} keer
+It opens only once - copy what you need when you open it. ¦ De link opent maar één keer - kopieer wat u nodig heeft als u hem opent.
+Open it securely ¦ Veilig openen
+You will need a passphrase to open it - {1} will give it to you another way, such as by phone or text. ¦ U heeft een wachtzin nodig om dit te openen - {1} geeft u die op een andere manier, bijvoorbeeld per telefoon of sms.
+To open it, we will email a code to this address. ¦ Om dit te openen, mailen wij een code naar dit adres.
+This email is for the person it was sent to. If it reached you by mistake, delete it and let us know. ¦ Deze mail is alleen bestemd voor de geadresseerde. Heeft u hem per ongeluk gekregen? Verwijder hem en laat het ons weten.
+Your code: {1} - ¦ Uw code: {1} -
+Your code is {1} ¦ Uw code is {1}
+Enter it on the page that asked for it, to open the secure link ¦ Vul de code in op de pagina die erom vroeg, om de beveiligde link te openen die
+sent you. It works for ¦ u stuurde. De code werkt
+If you did not ask for it, someone else has the link - ignore this email and let us know. ¦ Heeft u hier niet om gevraagd? Dan heeft iemand anders de link - negeer deze mail en laat het ons weten.
+Draw your signature in the box, or type it. ¦ Teken uw handtekening in het vak, of typ die.
+That signature is too big - clear it and draw it again. ¦ Deze handtekening is te groot - wis hem en teken opnieuw.
+That signature could not be read - clear it and draw it again. ¦ Deze handtekening kon niet worden gelezen - wis hem en teken opnieuw.
+Write your full name. ¦ Vul uw volledige naam in.
+Tick the box to say you agree to sign it. ¦ Vink aan dat u akkoord gaat met ondertekenen.
+You received this because {1} asked you to sign for {2}. The link is for you - please don't forward it. ¦ U ontvangt dit omdat {1} u heeft gevraagd te tekenen voor {2}. De link is alleen voor u - stuur hem niet door.
+Please sign: {1} - {2} ¦ Graag ondertekenen: {1} - {2}
+{1} sent you {2} to sign ¦ {1} heeft u {2} gestuurd om te ondertekenen
+Please read it and sign it online - it takes a minute, on a phone or a computer. Once we have countersigned, you will get a copy signed by both of us. ¦ Lees het en onderteken het online - het duurt een minuut, op telefoon of computer. Zodra wij ook hebben getekend, krijgt u een door beide partijen getekend exemplaar.
+Review and sign ¦ Bekijken en ondertekenen
+You received this as the signer for {1}. ¦ U ontvangt dit als ondertekenaar namens {1}.
+Signed: {1} - {2} ¦ Ondertekend: {1} - {2}
+{1} is signed ¦ {1} is ondertekend
+Thank you - both of us have signed it. A copy signed by both is attached ¦ Dank u wel - beide partijen hebben getekend. Het getekende exemplaar is bijgevoegd
+as a PDF ¦ als PDF
+. Keep it for your records. ¦ . Bewaar het voor uw administratie.
+Accepted for ¦ Geaccepteerd namens
+{1}, plus {2} ¦ {1}, plus {2}
+% of what is charged ¦ % van het afgeschreven bedrag
+{1} a payment ¦ {1} per betaling
+I authorize ¦ Ik geef
+to charge the card I add for each invoice from recurring invoice {1} ¦ toestemming om elke factuur van terugkerende factuur {1} van mijn kaart af te schrijven
+on its due date ¦ op de vervaldatum
+, plus a card fee of {1} ¦ , plus kaartkosten van {1}
+, until autopay is turned off. ¦ , totdat automatisch betalen wordt uitgezet.
+the past-due invoice ¦ de vervallen factuur
+the {1} past-due invoices ( ¦ de {1} vervallen facturen (
+Pay {1} now too - ¦ Betaal {1} nu ook -
+, with the card fee ¦ , inclusief kaartkosten
+. Autopay only charges invoices on their due date, so it won't pay ¦ . Automatisch betalen werkt alleen op de vervaldatum en betaalt
+this one. ¦ deze dus niet.
+What was past due changed before it could be paid, so nothing was charged for it - pay it from the invoice ¦ Het vervallen bedrag is gewijzigd voordat het kon worden betaald, dus er is niets afgeschreven - betaal vanaf de factuur
+Your card was charged for what was past due, but we could not record the payment here - we have been told and will put it right ¦ Het vervallen bedrag is van uw kaart afgeschreven, maar wij konden de betaling hier niet verwerken - wij hebben een melding gekregen en lossen dit op
+Autopay can't be set up from this invoice just now - get in touch and we'll help. ¦ Automatisch betalen kan nu niet vanaf deze factuur worden ingesteld - neem contact op, dan helpen wij u.
+What is past due has changed - reload this page to see it. ¦ Het vervallen bedrag is gewijzigd - laad deze pagina opnieuw.
+Enter your name. ¦ Vul uw naam in.
+Enter your email address, for the confirmation. ¦ Vul uw e-mailadres in, voor de bevestiging.
+Card details can't be taken just now - try again in a few minutes. ¦ Kaartgegevens kunnen nu niet worden verwerkt - probeer het over een paar minuten opnieuw.
+Autopay couldn't be set up from that link - get in touch and we'll help. ¦ Automatisch betalen kon niet via deze link worden ingesteld - neem contact op, dan helpen wij u.
+This recurring invoice has ended, so autopay wasn't set up. Nothing will be charged. ¦ Deze terugkerende factuur is beëindigd, dus automatisch betalen is niet ingesteld. Er wordt niets afgeschreven.
+That card setup isn't for this invoice - nothing has changed. ¦ Deze kaartregistratie hoort niet bij deze factuur - er is niets gewijzigd.
+Your card wasn't added, so autopay isn't on yet - try again. ¦ Uw kaart is niet toegevoegd, dus automatisch betalen staat nog niet aan - probeer het opnieuw.
+We couldn't confirm your card with Stripe just now - reload this page in a minute, or get in touch. ¦ Wij konden uw kaart nu niet bevestigen bij Stripe - laad deze pagina zo opnieuw, of neem contact op.
+Tick the invoices you want to pay ¦ Vink de facturen aan die u wilt betalen
+Pay up to ¦ Betaal maximaal
+invoices at a time ¦ facturen tegelijk
+One of those invoices has been paid or changed since the page loaded - check the list and try again ¦ Een van deze facturen is intussen betaald of gewijzigd - controleer de lijst en probeer het opnieuw
+Those invoices are in different currencies - pay each currency on its own ¦ Deze facturen hebben verschillende valuta - betaal elke valuta apart
+Card payments are limited to under ¦ Kaartbetalingen kunnen tot
+at a time - pay fewer invoices at once, or pay another way ¦ per keer - betaal minder facturen tegelijk, of op een andere manier
+That card is no longer saved - choose another ¦ Deze kaart is niet meer opgeslagen - kies een andere
+That card has expired - choose another or pay with a new card ¦ Deze kaart is verlopen - kies een andere of betaal met een nieuwe kaart
+Your bank wants to confirm this payment - choose A new card and enter the card details to approve it ¦ Uw bank wil deze betaling bevestigen - kies Een nieuwe kaart en vul de kaartgegevens in om goed te keuren
+Your card was declined: ¦ Uw kaart is geweigerd:
+. Try another card ¦ . Probeer een andere kaart
+Your saved cards are no longer with Stripe - nothing was charged. Pay with a new card, and save it again if you want one on file ¦ Uw opgeslagen kaarten staan niet meer bij Stripe - er is niets afgeschreven. Betaal met een nieuwe kaart en sla die eventueel op
+The payment could not be made just now - nothing was charged. Try again in a moment ¦ De betaling is nu niet gelukt - er is niets afgeschreven. Probeer het zo opnieuw
+The payment did not go through - nothing was charged. Try another card ¦ De betaling is niet gelukt - er is niets afgeschreven. Probeer een andere kaart
+This ticket is marked Urgent. If it is stopping work right now, call us on {1} rather than waiting for a reply. ¦ Dit ticket is dringend. Kunt u nu niet werken, bel ons dan op {1} in plaats van op een reactie te wachten.
+This ticket is marked High priority. If it is holding up your business, calling us on {1} gets you the fastest answer. ¦ Dit ticket heeft een hoge prioriteit. Heeft uw bedrijf er veel last van, bel ons dan op {1} voor het snelste antwoord.
+Earlier on this ticket ¦ Eerder in dit ticket
+View the ticket ¦ Ticket bekijken
+View your ticket ¦ Uw ticket bekijken
+New ticket ¦ Nieuw ticket
+Thank you - it is ticket {1} now, and we will reply to you here. To add anything, just reply to this email. ¦ Dank u wel - uw mail is nu ticket {1} en u krijgt hier antwoord. Beantwoord deze mail om iets toe te voegen.
+Ticket {1} was opened for you, as scheduled. ¦ Ticket {1} is volgens planning voor u aangemaakt.
+We have opened ticket {1} for you. ¦ Wij hebben ticket {1} voor u aangemaakt.
+We will keep you posted here - to add anything, just reply to this email. ¦ Wij houden u hier op de hoogte - beantwoord deze mail om iets toe te voegen.
+Ticket update ¦ Ticketupdate
+There is a new reply on your ticket {1}. ¦ Er is een nieuwe reactie op uw ticket {1}.
+{1} replied ¦ {1} heeft gereageerd
+{1} replied on ticket {2}. ¦ {1} heeft gereageerd op ticket {2}.
+- it closes by itself after ¦ - het ticket sluit vanzelf na
+We have marked ticket {1} resolved. ¦ Wij hebben ticket {1} op opgelost gezet.
+If that sorts it, there is nothing more to do{1}. If not, reply to this email or reopen it and tell us what is still wrong. ¦ Is het hiermee opgelost, dan hoeft u niets te doen{1}. Zo niet, beantwoord dan deze mail of heropen het ticket en vertel ons wat er nog mis is.
+View or reopen it ¦ Bekijken of heropenen
+The conversation ¦ Het gesprek
+Ticket {1} is closed. We hope it was sorted the way you wanted. ¦ Ticket {1} is gesloten. Wij hopen dat het naar wens is opgelost.
+Tell us how we did ¦ Laat weten hoe het ging
+Visit cancelled ¦ Bezoek geannuleerd
+Work booked ¦ Werk ingepland
+The work booked on ticket {1} is cancelled - the calendar file with this email takes it out of your calendar. We will be in touch to book it again. ¦ Het geplande werk voor ticket {1} is geannuleerd - het agendabestand bij deze mail haalt het uit uw agenda. Wij nemen contact op om het opnieuw in te plannen.
+We have booked the work on ticket {1} for ¦ Wij hebben het werk voor ticket {1} ingepland op
+. The calendar file with this email adds it to your calendar. ¦ . Met het agendabestand bij deze mail zet u het in uw agenda.
+What it is about ¦ Waar het over gaat
+Ticket assigned ¦ Ticket toegewezen
+Your ticket is with {1} ¦ Uw ticket is in behandeling bij {1}
+Your ticket has been picked up ¦ Uw ticket is opgepakt
+Copied in ¦ Toegevoegd in cc
+{1} added you to ticket {2} ¦ {1} heeft u toegevoegd aan ticket {2}
+, so you will get its updates. To add anything, just reply to this email. ¦ , dus u krijgt de updates. Beantwoord deze mail om iets toe te voegen.
+Replies so far ¦ Reacties tot nu toe
+You get this because you emailed {1}. ¦ U ontvangt dit omdat u {1} heeft gemaild.
+You get this as the contact on ticket {1} with {2}. ¦ U ontvangt dit als contact van ticket {1} bij {2}.
+You get this because you are copied in on ticket {1} - ask {2} if you would like to stop. ¦ U ontvangt dit omdat u in cc staat bij ticket {1} - laat het {2} weten als u dit niet meer wilt.
+You get this because you asked for every update on ¦ U ontvangt dit omdat u alle updates wilt krijgen over tickets van
+'s tickets - change that under Your account in the client portal. ¦ - wijzig dit bij Uw account in het klantportaal.
+You get this as the contact on ticket {1} with {2}, or copied in as someone following it - ask {3} if you would like to stop. ¦ U ontvangt dit als contact van ticket {1} bij {2}, of omdat u het ticket volgt - laat het {3} weten als u dit niet meer wilt.
+You get this because you are following ticket {1} with {2} - ask {3} if you would like to stop. ¦ U ontvangt dit omdat u ticket {1} bij {2} volgt - laat het {3} weten als u dit niet meer wilt.
+You get this because {1} copied you in on ticket {2} - ask {3} if you would like to stop. ¦ U ontvangt dit omdat {1} u in cc heeft gezet bij ticket {2} - laat het {3} weten als u dit niet meer wilt.
+New ticket at ¦ Nieuw ticket bij
+{1} raised a ticket at ¦ {1} heeft een ticket aangemaakt bij
+View it in the portal ¦ Bekijken in het portaal
+You get this because you asked to hear about new tickets at ¦ U ontvangt dit omdat u bericht wilt over nieuwe tickets bij
+- change that under Your account in the client portal. ¦ - wijzig dit bij Uw account in het klantportaal.
+] We have your email ¦ ] Wij hebben uw mail ontvangen
+You get this because {1} asked you to approve it. ¦ U ontvangt dit omdat {1} u om goedkeuring heeft gevraagd.
+You get this as the contact on ticket {1}. ¦ U ontvangt dit als contact van ticket {1}.
+Approval needed ¦ Goedkeuring nodig
+{1} needs your approval - ¦ {1} heeft uw goedkeuring nodig -
+{1} needs your approval for a task on ticket {2} before the work goes ahead. ¦ {1} heeft uw goedkeuring nodig voor een taak op ticket {2} voordat het werk begint.
+Review and approve ¦ Bekijken en goedkeuren
+Ticket task approval required - [{1}] - ¦ Goedkeuring nodig voor taak - [{1}] -
+Ticket closed ¦ Ticket gesloten
+That ticket is closed, so nobody will act on your reply - raise a new ticket instead ¦ Dit ticket is gesloten, dus uw antwoord wordt niet behandeld - maak een nieuw ticket aan
+You replied to ticket ¦ U heeft gereageerd op ticket
+To raise a new ticket, send a new email to {1}. ¦ Stuur een nieuwe mail naar {1} om een nieuw ticket aan te maken.
+Email us ¦ Mail ons
+You get this because you replied to a closed ticket. ¦ U ontvangt dit omdat u op een gesloten ticket heeft gereageerd.
+right now ¦ zojuist
+Try a different search, or clear the filters to see everything. ¦ Probeer een andere zoekopdracht, of wis de filters om alles te zien.
+Clear Filters ¦ Filters wissen

@@ -1,0 +1,291 @@
+This invoice is paid, or no longer open for payment ¦ Deze factuur is betaald, of kan niet meer worden betaald
+Nothing is owed on this invoice ¦ Op deze factuur staat niets meer open
+Paying online is not available just now ¦ Online betalen is nu niet beschikbaar
+This invoice is over the limit for paying online - please get in touch to pay it another way ¦ Deze factuur is te hoog om online te betalen - neem contact op om op een andere manier te betalen
+This link isn't working - open it again from the email. ¦ Deze link werkt niet - open hem opnieuw vanuit de mail.
+Tick the box to agree to autopay first. ¦ Vink eerst aan dat u akkoord gaat met automatisch betalen.
+This invoice link isn't working - open it again from the email. ¦ Deze factuurlink werkt niet - open hem opnieuw vanuit de mail.
+This approval link isn't working ¦ Deze goedkeuringslink werkt niet
+It may have been mistyped, or the task is no longer waiting for approval. Ask whoever sent it for a new link. ¦ De link is misschien verkeerd overgenomen, of de taak wacht niet meer op goedkeuring. Vraag de afzender om een nieuwe link.
+Task Approval ¦ Taak goedkeuren
+You have been asked to approve the following task ¦ U bent gevraagd om deze taak goed te keuren
+Yes, Approve ¦ Ja, goedkeuren
+Approve Task ¦ Taak goedkeuren
+Not expecting this? Get in touch using the details below. ¦ Verwachtte u dit niet? Neem contact op via onderstaande gegevens.
+Approved ¦ Goedgekeurd
+&mdash; nothing further is needed. ¦ &mdash; u hoeft verder niets te doen.
+&mdash; this task was not approved. ¦ &mdash; deze taak is niet goedgekeurd.
+Ticket details ¦ Ticketgegevens
+This invoice link isn't working ¦ Deze factuurlink werkt niet
+It may have been mistyped or replaced. Ask whoever sent it for a new link. ¦ De link is misschien verkeerd overgenomen of vervangen. Vraag de afzender om een nieuwe link.
+View Invoice ¦ Factuur bekijken
+is charged to ¦ wordt afgeschreven van
+is paid by ¦ wordt betaald met
+Autopay is on ¦ Automatisch betalen staat aan
+Each invoice for {1} {2} on its due date - nothing to do. ¦ Elke factuur voor {1} {2} op de vervaldatum - u hoeft niets te doen.
+It won't go through just now - {1}. Get in touch to change the card. ¦ De afschrijving lukt nu niet - {1}. Neem contact op om de kaart te wijzigen.
+Invoice {1} is past due, and autopay only charges invoices on their due date - pay it from its page. ¦ Factuur {1} is over de vervaldatum en automatisch betalen werkt alleen op de vervaldatum - betaal vanaf de factuurpagina.
+Each invoice for ¦ Elke factuur voor
+is charged to your card on its due date, with a receipt by email - no paying each one by hand. ¦ wordt op de vervaldatum van uw kaart afgeschreven, met een betaalbewijs per mail - u hoeft ze niet meer zelf te betalen.
+Recurring invoice ¦ Terugkerende factuur
+Next invoice ¦ Volgende factuur
+Charged too, on its due date, {1} ¦ Wordt ook afgeschreven, op de vervaldatum {1}
+{1}, added to each charge ¦ {1}, bij elke afschrijving
+Your email ¦ Uw e-mailadres
+For the confirmation. ¦ Voor de bevestiging.
+Continue to Card Details ¦ Verder naar kaartgegevens
+One moment ¦ Een moment
+The card form couldn't load - check your connection and reload this page, or get in touch. ¦ Het kaartformulier kon niet worden geladen - controleer uw verbinding en laad de pagina opnieuw, of neem contact op.
+Your card goes straight to Stripe, our payment processor - we never see its number. {1} ¦ Uw kaart gaat rechtstreeks naar Stripe, onze betaalverwerker - wij zien het nummer nooit. {1}
+Back to invoice {1} ¦ Terug naar factuur {1}
+Not found. ¦ Niet gevonden.
+Your card may have been updated already, or the link replaced by a newer email. Get in touch if your card still needs changing{1}. ¦ Uw kaart is misschien al bijgewerkt, of de link is vervangen door een nieuwere mail. Neem contact op als uw kaart nog gewijzigd moet worden{1}.
+This link isn't working ¦ Deze link werkt niet
+Nothing to change ¦ Niets te wijzigen
+This card doesn't pay any invoices automatically now, so there's nothing to update. Get in touch if you think it should{1}. ¦ Deze kaart betaalt nu geen facturen automatisch, dus er is niets bij te werken. Neem contact op als dat volgens u wel zo hoort{1}.
+Your card can't be changed here just now ¦ Uw kaart kan hier nu niet worden gewijzigd
+Get in touch and we'll change it with you{1}. ¦ Neem contact op, dan wijzigen wij de kaart samen met u{1}.
+these invoices ¦ deze facturen
+this invoice ¦ deze factuur
+at the end of this month ¦ aan het einde van deze maand
+at the end of ¦ aan het einde van
+Your card is updated ¦ Uw kaart is bijgewerkt
+Autopay charges your new card from now on - nothing else to do. ¦ Automatisch betalen gebruikt voortaan uw nieuwe kaart - u hoeft verder niets te doen.
+Update your card ¦ Uw kaart bijwerken
+The card that pays {1} automatically ¦ De kaart die {1} automatisch betaalt
+has expired ¦ is verlopen
+, so autopay can't charge it. Add the card you use now and autopay carries on. ¦ , dus automatisch betalen lukt niet. Voeg uw huidige kaart toe, dan gaat automatisch betalen door.
+expires {1} ¦ verloopt {1}
+. Add your new card and autopay carries on as it is. ¦ . Voeg uw nieuwe kaart toe, dan gaat automatisch betalen gewoon door.
+Card on file ¦ Opgeslagen kaart
+each {1} ¦ per {1}
+Open the link you were sent, and download from there. ¦ Open de link die u heeft gekregen en download het bestand daar.
+The link is not right - check you have all of it. ¦ De link klopt niet - controleer of u de hele link heeft.
+It has expired. ¦ De link is verlopen.
+It has been downloaded as many times as it allowed. ¦ Het maximale aantal downloads is bereikt.
+It was turned off. ¦ De link is uitgezet.
+Enter the passphrase or code first. ¦ Vul eerst de wachtzin of code in.
+The documentation it shared is no longer there - ask for a new link. ¦ De gedeelde documentatie is er niet meer - vraag om een nieuwe link.
+The file it shared has been removed. ¦ Het gedeelde bestand is verwijderd.
+That was the last download this link allows. ¦ Dit was de laatste download met deze link.
+It can be downloaded {1} more ¦ Downloaden kan nog {1}
+The link keeps working until ¦ De link werkt tot
+We couldn't confirm that payment ¦ Wij konden deze betaling niet bevestigen
+Get in touch with us before you try to pay again. ¦ Neem contact met ons op voordat u opnieuw betaalt.
+Paying online isn't available just now ¦ Online betalen is nu niet beschikbaar
+Get in touch to pay this invoice another way. ¦ Neem contact op om deze factuur op een andere manier te betalen.
+It may have been mistyped, or the invoice is already paid. Ask whoever sent it for a new link. ¦ De link is misschien verkeerd overgenomen, of de factuur is al betaald. Vraag de afzender om een nieuwe link.
+This invoice can't be paid online ¦ Deze factuur kan niet online worden betaald
+Get in touch to pay it another way. ¦ Neem contact op om op een andere manier te betalen.
+Payment for Invoice: ¦ Betaling voor factuur:
+Product ¦ Product
+Qty ¦ Aantal
+Payment Total: ¦ Totaal te betalen:
+With a {1} card fee for paying by card, which goes on the invoice as a line. ¦ Inclusief {1} kaartkosten, die als regel op de factuur komen.
+Pay Invoice ¦ Factuur betalen
+Saving a card isn't available just now ¦ Een kaart opslaan is nu niet mogelijk
+Card payments are already set up ¦ Kaartbetalingen zijn al ingesteld
+You can pay this invoice by card now. ¦ U kunt deze factuur nu met een kaart betalen.
+Setup Stripe payments for ¦ Stripe-betalingen instellen voor
+In order to make online payments, please create a Stripe customer record for ¦ Maak voor online betalingen een Stripe-klantrecord aan voor
+If you save payment details in future, you also grant consent for automatic payments. ¦ Als u later betaalgegevens opslaat, geeft u ook toestemming voor automatische betalingen.
+Client ¦ Klant
+Your Name ¦ Uw naam
+Your Email ¦ Uw e-mailadres
+Stripe processes your information in accordance with its Privacy Policy and Terms. ¦ Stripe verwerkt uw gegevens volgens het eigen privacybeleid en de eigen voorwaarden.
+Continue ¦ Verder
+This quote link isn't working - open it again from the email. ¦ Deze offertelink werkt niet - open hem opnieuw vanuit de mail.
+This contract link isn't working - open it again from the email. ¦ Deze contractlink werkt niet - open hem opnieuw vanuit de mail.
+This request was withdrawn, so it wasn't signed ¦ Dit verzoek is ingetrokken, dus er is niet getekend
+Signed - thank you. We'll countersign it and email you a copy. ¦ Ondertekend - dank u wel. Wij tekenen het ook en mailen u een exemplaar.
+This ticket link isn't working - open it again from the email. ¦ Deze ticketlink werkt niet - open hem opnieuw vanuit de mail.
+Ticket closed - thank you ¦ Ticket gesloten - dank u wel
+Ticket reopened - now tell us what is still wrong: reply to our email, or give us a call ¦ Ticket heropend - vertel ons wat er nog mis is: beantwoord onze mail, of bel ons
+Feedback recorded - thank you ¦ Feedback ontvangen - dank u wel
+Nothing is booked on this ticket. ¦ Er is niets ingepland voor dit ticket.
+That quote is not available. ¦ Deze offerte is niet beschikbaar.
+This quote link has expired. ¦ Deze offertelink is verlopen.
+That invoice is not available. ¦ Deze factuur is niet beschikbaar.
+This invoice link has expired. ¦ Deze factuurlink is verlopen.
+Thank you - autopay is on ¦ Dank u wel - automatisch betalen staat aan
+, with ¦ , met
+Your payment of ¦ Uw betaling van
+What was past due wasn't paid: ¦ Wat over de vervaldatum was, is niet betaald:
+A confirmation is on its way by email ¦ Een bevestiging is per mail onderweg
+Thank you - autopay now charges ¦ Dank u wel - automatisch betalen gebruikt nu
+Thank you - you can pay by card now ¦ Dank u wel - u kunt nu met een kaart betalen
+Card payments are already set up - you can pay by card now ¦ Kaartbetalingen zijn al ingesteld - u kunt nu met een kaart betalen
+That file is not available. ¦ Dit bestand is niet beschikbaar.
+This contract link isn't working ¦ Deze contractlink werkt niet
+It may have been mistyped, or the contract deleted. Ask whoever sent it for a new link. ¦ De link is misschien verkeerd overgenomen, of het contract is verwijderd. Vraag de afzender om een nieuwe link.
+A newer version was sent - sign from the latest email. ¦ Er is een nieuwere versie verstuurd - teken vanuit de laatste mail.
+It can no longer be signed. If you were expecting to sign it, ask us for a new link. ¦ Ondertekenen kan niet meer. Verwachtte u dat wel? Vraag ons dan om een nieuwe link.
+Contract ¦ Contract
+For {1} · from {2} ¦ Voor {1} · van {2}
+Read it through, then sign below - it takes a minute. We countersign after, and you get a copy signed by both of us. ¦ Lees het door en teken hieronder - het duurt een minuut. Daarna tekenen wij ook en krijgt u een door beide partijen getekend exemplaar.
+{1} signed it {2}. We'll countersign it and email you a copy signed by both of us. ¦ {1} heeft getekend op {2}. Wij tekenen het ook en mailen u een door beide partijen getekend exemplaar.
+{1}. Keep the PDF for your records. ¦ {1}. Bewaar de PDF voor uw administratie.
+This request was withdrawn ¦ Dit verzoek is ingetrokken
+Questions about this contract? Contact {1} ¦ Vragen over dit contract? Neem contact op met {1}
+at ¦ via
+or {1} ¦ of {1}
+Autopay will charge ¦ Automatisch betalen schrijft af van
+This is paid automatically by ¦ Dit wordt automatisch betaald met
+- plus a ¦ - plus
+{1} on {2} - nothing to do, unless you would rather pay now. ¦ {1} op {2} - u hoeft niets te doen, tenzij u liever nu betaalt.
+Pay Now ¦ Nu betalen
+Securely, by card{1} ¦ Veilig, met kaart{1}
+Set up autopay once, and the invoice for {1} each {2} is charged to your card on its due date{3}. It takes a minute, with no sign-in. ¦ Stel automatisch betalen één keer in. De factuur voor {1} wordt dan per {2} op de vervaldatum van uw kaart afgeschreven{3}. Het duurt een minuut, zonder inloggen.
+Questions about this invoice? Contact {1} ¦ Vragen over deze factuur? Neem contact op met {1}
+This quote link isn't working ¦ Deze offertelink werkt niet
+Accept {1}? ¦ {1} accepteren?
+{1}We'll be told straight away and be in touch to get started. ¦ {1}Wij krijgen direct bericht en nemen contact op om te beginnen.
+Accept ¦ Accepteren
+Decline {1}? ¦ {1} afwijzen?
+We'll be told. If something needs changing, a reply to our email gets you a new quote. ¦ Wij krijgen bericht. Moet er iets anders? Beantwoord dan onze mail voor een nieuwe offerte.
+It was good until {1} - ask us for an updated one. ¦ De offerte was geldig tot {1} - vraag ons om een bijgewerkte offerte.
+Send a Purchase Order ¦ Inkooporder sturen
+This quote is still being put together and may change. ¦ Aan deze offerte wordt nog gewerkt; er kan nog iets wijzigen.
+Questions about this quote? Contact {1} ¦ Vragen over deze offerte? Neem contact op met {1}
+. Sign below to accept it - we'll be told straight away and be in touch to get started. ¦ . Teken hieronder om te accepteren - wij krijgen direct bericht en nemen contact op om te beginnen.
+PDF file ¦ PDF-bestand
+A purchase order, or anything else for us with {1} - it goes straight to us. ¦ Een inkooporder, of iets anders voor ons bij {1} - het komt direct bij ons binnen.
+This ticket link isn't working ¦ Deze ticketlink werkt niet
+It may have been cut short when it was copied, or it's from an email whose links have stopped working - as they do when a ticket moves. Reply to the email to reach us ¦ De link is misschien niet volledig gekopieerd, of komt uit een mail waarvan de links niet meer werken. Beantwoord de mail om ons te bereiken
+, or call us on ¦ , of bel ons op
+{1} hours ¦ {1} uur
+Remote - we will connect to you ¦ Op afstand - wij maken verbinding met u
+your technical contacts ¦ uw technische contacten
+your billing contacts ¦ uw factuurcontacten
+the ticket's contact ¦ het contact van het ticket
+We are waiting on you ¦ Wij wachten op u
+Need to add something? ¦ Wilt u iets toevoegen?
+Close it if everything is working ¦ Sluit het ticket als alles werkt
+- or leave it, and it closes by itself after ¦ - of doe niets, dan sluit het vanzelf na
+. If it is not, reopen it and tell us what is still wrong. ¦ . Werkt het niet, heropen het dan en vertel ons wat er nog mis is.
+in the ¦ in het
+client portal ¦ klantportaal
+by emailing ¦ door te mailen naar
+Client Portal ¦ Klantportaal
+Client portal ¦ Klantportaal
+We aim to reply by {1} ¦ Wij proberen te reageren voor {1}
+Booked for {1} ¦ Ingepland op {1}
+Add to Calendar ¦ Toevoegen aan agenda
+Waiting for approval: {1} ¦ Wacht op goedkeuring: {1}
+We need a go-ahead before we do this - we have emailed {1} a link to approve it ¦ Wij hebben akkoord nodig voordat wij dit doen - wij hebben {1} een link gemaild om het goed te keuren
+Our last message needs an answer before we can carry on. ¦ Wij hebben een antwoord op ons laatste bericht nodig om verder te kunnen.
+Reply to any of our emails about this ticket - it goes straight onto it. Screenshots and files can go with it. ¦ Beantwoord een van onze mails over dit ticket - uw antwoord komt direct bij het ticket. U kunt schermafbeeldingen en bestanden meesturen.
+Sign in to the client portal to reply - screenshots and files can go with it. ¦ Log in op het klantportaal om te reageren - u kunt schermafbeeldingen en bestanden meesturen.
+Give us a call on {1}. ¦ Bel ons op {1}.
+Reply by Email ¦ Reageren per mail
+Reply in the Client Portal ¦ Reageren in het klantportaal
+Call {1} ¦ Bel {1}
+Glad it is sorted. ¦ Fijn dat het is opgelost.
+Reopen this ticket? ¦ Dit ticket heropenen?
+We will pick it up again. Then reply to our email, or call us, and tell us what is still wrong. ¦ Wij pakken het weer op. Beantwoord daarna onze mail, of bel ons, en vertel wat er nog mis is.
+Reopen It ¦ Heropenen
+Sorry this one didn't go the way it should have. Call us on {1} and we will put it right. ¦ Jammer dat dit niet goed ging. Bel ons op {1}, dan lossen wij het op.
+Need more help with this? Replies to a closed ticket don't reach us - raise a new one{1}{2}{3}. ¦ Heeft u hier nog hulp bij nodig? Reacties op een gesloten ticket bereiken ons niet - maak een nieuw ticket aan{1}{2}{3}.
+Contact us ¦ Contact
+This ticket is marked {1}. If it is stopping work right now, call us rather than waiting for a reply. ¦ Dit ticket heeft prioriteit {1}. Kunt u nu niet werken, bel ons dan in plaats van op een reactie te wachten.
+Website ¦ Website
+Nothing here ¦ Niets gevonden
+It may have been taken down. ¦ Het is misschien verwijderd.
+All articles ¦ Alle artikelen
+Help Center ¦ Helpcentrum
+{1} | Help Center ¦ {1} | Helpcentrum
+Dark mode ¦ Donkere modus
+Light mode ¦ Lichte modus
+The 6-digit code from the email ¦ De 6-cijferige code uit de mail
+Checking the link... ¦ Link controleren...
+This link no longer works ¦ Deze link werkt niet meer
+If you still need it, ask {1} for a new link. ¦ Heeft u het nog nodig, vraag {1} dan om een nieuwe link.
+Destroyed ¦ Vernietigd
+The link no longer opens, for you or anyone else. You can close this page. ¦ De link werkt niet meer, ook niet voor anderen. U kunt deze pagina sluiten.
+Enter the passphrase ¦ Vul de wachtzin in
+You should have been given it separately - by phone or text, not with the link. ¦ U heeft die apart gekregen - per telefoon of sms, niet samen met de link.
+Passphrase ¦ Wachtzin
+Check it is you ¦ Controleren of u het bent
+We will email a 6-digit code to ¦ Wij mailen een 6-cijferige code naar
+Code sent - it can take a minute to arrive, and works for {1} minutes. ¦ Code verstuurd - het kan een minuut duren, en de code werkt {1} minuten.
+Email Me a Code ¦ Mail mij een code
+Send Another Code ¦ Nieuwe code sturen
+Reveal ¦ Tonen
+Copy ¦ Kopiëren
+Username ¦ Gebruikersnaam
+2FA code ¦ 2FA-code
+Time left on this code ¦ Resterende tijd van deze code
+I Have What I Need - Destroy This Link ¦ Ik heb alles - vernietig deze link
+Your download has started. Check your downloads folder. ¦ Uw download is gestart. Kijk in uw downloadmap.
+Website or address ¦ Website of adres
+2FA secret ¦ 2FA-sleutel
+- if it has one, and you can ¦ - als die er is, en u erbij kunt
+The key under &quot;can't scan the code&quot; ¦ De sleutel bij &quot;kan de code niet scannen&quot;
+Anything we should know ¦ Moeten wij nog iets weten
+Send Securely ¦ Veilig versturen
+Encrypted on the way and when stored. It goes to {1} only, and this link then stops working. ¦ Versleuteld onderweg en bij opslag. Het gaat alleen naar {1}, en daarna werkt deze link niet meer.
+Sent - thank you ¦ Verstuurd - dank u wel
+{1} has it. You can close this page. ¦ {1} heeft het ontvangen. U kunt deze pagina sluiten.
+A private link from {1}{2}{3} ¦ Een privélink van {1}{2}{3}
+If this reached you by mistake, close it and let us know. ¦ Heeft u dit per ongeluk gekregen? Sluit het en laat het ons weten.
+It isn't available. ¦ Dit is niet beschikbaar.
+It expired ¦ De link verliep op
+It could be opened once, and it has been. ¦ De link kon één keer worden geopend, en dat is gebeurd.
+It has been opened as many times as it allowed. ¦ Het maximale aantal keren openen is bereikt.
+It was locked after too many wrong tries. ¦ De link is vergrendeld na te veel verkeerde pogingen.
+It was destroyed once it had been opened. ¦ De link is na het openen vernietigd.
+It has already been used to send what was asked for. ¦ De link is al gebruikt om het gevraagde te versturen.
+It may have expired, been used up or been turned off. ¦ De link is misschien verlopen, opgebruikt of uitgezet.
+Works until ¦ Werkt tot
+It can be used once. ¦ U kunt de link één keer gebruiken.
+It can be opened any number of times until then. ¦ Tot die tijd kunt u de link onbeperkt openen.
+It opens once. ¦ De link kan één keer worden geopend.
+It can be opened {1} more ¦ Openen kan nog {1}
+That was the last time this link opens - copy what you need now. On this device you can come back to it for {1} minutes. ¦ Dit was de laatste keer dat deze link opent - kopieer nu wat u nodig heeft. Op dit apparaat kunt u er nog {1} minuten bij.
+It keeps working until ¦ De link blijft werken tot
+login details ¦ inloggegevens
+a secure note ¦ een beveiligde notitie
+a document ¦ een document
+a file ¦ een bestand
+your IT documentation ¦ uw IT-documentatie
+IT documentation ¦ IT-documentatie
+Something from ¦ Iets van
+{1} is asking you to send a login. ¦ {1} vraagt u om inloggegevens te sturen.
+{1} sent you {2}. ¦ {1} heeft u {2} gestuurd.
+{1} sent you {2} ¦ {1} heeft u {2} gestuurd
+You opened this a moment ago on this device - opening it again does not use it up. ¦ U heeft dit net op dit apparaat geopend - opnieuw openen telt niet mee.
+Send us: ¦ Stuur ons:
+{1} is asking you for this login. Fill in what you have - it is encrypted and goes straight to them, never by email. ¦ {1} vraagt u om deze inloggegevens. Vul in wat u heeft - het wordt versleuteld en gaat direct naar hen, nooit per mail.
+It can only be shown once - have somewhere safe ready to put it, like your password manager. ¦ Dit wordt maar één keer getoond - zorg voor een veilige plek om het te bewaren, zoals uw wachtwoordbeheerder.
+{1} sent you a file - ¦ {1} heeft u een bestand gestuurd -
+IT documentation for ¦ IT-documentatie voor
+{1} sent you your IT documentation, as a PDF - ¦ {1} heeft u uw IT-documentatie gestuurd, als PDF -
+, made ¦ , gemaakt op
+It has passwords in it, so the PDF asks for a password of its own when you open it - ¦ Er staan wachtwoorden in, dus de PDF vraagt bij het openen om een eigen wachtwoord -
+will give it to you another way. ¦ geeft u dat op een andere manier.
+The link is not right - check you have all of it, including everything after the #. ¦ De link klopt niet - controleer of u de hele link heeft, ook alles na de #.
+That passphrase is not right. {1} more ¦ Deze wachtzin klopt niet. Nog {1}
+before the link locks. ¦ voordat de link vergrendelt.
+A code was just sent - give it a minute to arrive before asking for another. ¦ Er is net een code verstuurd - wacht een minuut voordat u een nieuwe aanvraagt.
+The code could not be sent - ask ¦ De code kon niet worden verstuurd - vraag
+for a passphrase instead. ¦ om een wachtzin.
+That code has run out - send another. ¦ Deze code is verlopen - vraag een nieuwe aan.
+That code is not right. {1} more ¦ Deze code klopt niet. Nog {1}
+Nothing to show here. ¦ Hier is niets te tonen.
+The login it shared is no longer there - ask for a new link. ¦ De gedeelde inloggegevens zijn er niet meer - vraag om een nieuwe link.
+The document it shared has been removed. ¦ Het gedeelde document is verwijderd.
+Open it first. ¦ Open het eerst.
+Something you typed is too long - keep each field shorter. ¦ Een van de velden is te lang - houd elk veld korter.
+Fill in the username, the password, or both. ¦ Vul de gebruikersnaam, het wachtwoord of beide in.
+That 2FA secret does not look right - it is the key shown under "can't scan the code", or leave it empty. ¦ Deze 2FA-sleutel lijkt niet te kloppen - het is de sleutel bij "kan de code niet scannen". U mag het veld ook leeg laten.
+This unsubscribe link isn't working. ¦ Deze afmeldlink werkt niet.
+This unsubscribe link isn't working ¦ Deze afmeldlink werkt niet
+It may have been cut short, or the address it was for has changed. Reply to the email, and we'll take you off. ¦ De link is misschien niet volledig, of het adres is gewijzigd. Beantwoord de mail, dan melden wij u af.
+Unsubscribed ¦ Afgemeld
+Unsubscribe ¦ Afmelden
+won't get the emails {1} sends to all its clients. ¦ krijgt de mails die {1} aan alle klanten stuurt niet meer.
+Emails about your tickets, invoices and quotes still come to you. ¦ Mails over uw tickets, facturen en offertes blijft u ontvangen.
+Changed your mind? ¦ Toch van gedachten veranderd?
+Subscribe Again ¦ Opnieuw aanmelden
+You'll get them again. ¦ U krijgt ze dan weer.
+Stop the emails {1} sends to all its clients at ¦ Stop de mails die {1} aan alle klanten stuurt, op

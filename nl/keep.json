@@ -1,0 +1,13 @@
+{
+    "functions/contract_signature.php": [
+        "contractMoney",
+        "contractNetTermsText",
+        "contractSlaRows",
+        "contractSlaTableHtml",
+        "contractPlaceholderValues",
+        "contractFillTerms",
+        "contractDocumentHtml",
+        "contractDocumentHash",
+        "contractDocumentIs"
+    ]
+}

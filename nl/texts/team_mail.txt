@@ -1,0 +1,42 @@
+A client ¦ Een klant
+No client ¦ Geen klant
+by email ¦ per mail
+by text ¦ per sms
+through the API ¦ via de API
+, as scheduled ¦ , volgens planning
+by an RMM alert ¦ door een RMM-melding
+by a problem on a managed instance ¦ door een probleem op een beheerde omgeving
+A recurring ticket was raised ¦ Er is een terugkerend ticket aangemaakt
+raised a ticket ¦ heeft een ticket aangemaakt
+A ticket was raised ¦ Er is een ticket aangemaakt
+{1} for {2}, as scheduled. ¦ {1} voor {2}, volgens planning.
+{1}{2} for {3}. ¦ {1}{2} voor {3}.
+Its invoice ¦ De factuur
+for {1} was paid in full - ¦ van {1} is volledig betaald -
+{1} is ready to work on ¦ {1} kan worden opgepakt
+- it is Open again, from On Hold. ¦ - het ticket staat weer op Open in plaats van On Hold.
+Client replied ¦ Klant heeft gereageerd
+replied to {1}{2}. ¦ heeft gereageerd op {1}{2}.
+Answer it in ITFlow, so the client gets your reply. ¦ Reageer in ITFlow, zodat de klant uw antwoord krijgt.
+Mentioned you ¦ U bent genoemd
+mentioned you in an internal note on {1}. ¦ heeft u genoemd in een interne notitie bij {1}.
+wrote - only your team can see this ¦ schreef - alleen uw team kan dit zien
+Open the note ¦ Notitie openen
+Assigned to you ¦ Aan u toegewezen
+assigned {1} to you. ¦ heeft {1} aan u toegewezen.
+The work booked on {1} is with someone else now - the calendar file with this email takes it out of your calendar. ¦ Het geplande werk voor {1} is nu bij iemand anders - het agendabestand bij deze mail haalt het uit uw agenda.
+The work booked on {1} is cancelled - the calendar file with this email takes it out of your calendar. ¦ Het geplande werk voor {1} is geannuleerd - het agendabestand bij deze mail haalt het uit uw agenda.
+{1} is booked for ¦ {1} is ingepland op
+- the calendar file with this email adds it to your calendar. ¦ - met het agendabestand bij deze mail zet u het in uw agenda.
+{1} is the lead agent. ¦ {1} is de hoofdbehandelaar.
+Your time helping on {1} is cancelled - the calendar file with this email takes it out of your calendar. ¦ Uw hulp bij {1} is geannuleerd - het agendabestand bij deze mail haalt het uit uw agenda.
+added you to help on {1}.{2} It isn't booked on your calendar. ¦ heeft u toegevoegd als hulp bij {1}.{2} Het staat niet in uw agenda.
+You're booked to help on {1} for ¦ U staat ingepland om te helpen bij {1} op
+- the calendar file with this email adds it to your calendar.{1} ¦ - met het agendabestand bij deze mail zet u het in uw agenda.{1}
+SLA missed ¦ SLA gemist
+SLA at risk ¦ SLA in gevaar
+The vendor ¦ De leverancier
+Waiting on the vendor ¦ Wacht op leverancier
+{1} hasn't answered on {2} in ¦ {1} reageert niet op {2}, al
+a while ¦ een tijd
+Chase them, or stop the ticket waiting on them if they answered another way. ¦ Neem contact op, of haal het ticket uit de wacht als er op een andere manier is gereageerd.

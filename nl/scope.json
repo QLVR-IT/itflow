@@ -1,0 +1,26 @@
+{
+    "files": [
+        "client/*.php",
+        "client/includes/*.php",
+        "guest/*.php",
+        "guest/includes/*.php",
+        "client/modals/*.php",
+        "client/modals/*/*.php",
+        "login.php",
+        "functions/email.php",
+        "functions/email_template.php",
+        "functions/billing_email.php",
+        "functions/portal.php",
+        "functions/portal_invite.php",
+        "functions/share.php",
+        "functions/contract_signature.php",
+        "functions/quote_signature.php",
+        "functions/contact_unsubscribe.php",
+        "functions/billing_pay.php",
+        "functions/ticket.php",
+        "functions/format.php",
+        "includes/billing_paper.php",
+        "functions/billing_pdf.php",
+        "includes/contract_signature_pad.php"
+    ]
+}

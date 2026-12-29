@@ -1,0 +1,55 @@
+Tax ID: ¦ Btw-nummer:
+Packing Slip ¦ Pakbon
+Recurring Invoice ¦ Terugkerende factuur
+Ship to ¦ Verzenden naar
+Prepared for ¦ Opgesteld voor
+Bill to ¦ Factuuradres
+Name, signature and date ¦ Naam, handtekening en datum
+Packed by ¦ Ingepakt door
+Received by ¦ Ontvangen door
+Total up front ¦ Totaal vooraf
+Item ¦ Omschrijving
+Price ¦ Prijs
+Tax ¦ Btw
+Notes ¦ Opmerkingen
+Subtotal ¦ Subtotaal
+Discount ¦ Korting
+Full name ¦ Volledige naam
+Signature ¦ Handtekening
+How to sign ¦ Manier van ondertekenen
+Draw ¦ Tekenen
+Type ¦ Typen
+Draw your signature here ¦ Teken hier uw handtekening
+Sign here with your mouse, finger or pen ¦ Teken hier met uw muis, vinger of pen
+Clear ¦ Wissen
+Write your full name above ¦ Vul hierboven uw volledige naam in
+Your name, typed, is your signature. ¦ Uw getypte naam is uw handtekening.
+I agree to sign this electronically ¦ Ik ga akkoord met elektronisch ondertekenen
+Signed for ¦ Ondertekend namens
+" alt="Signature of ¦ " alt="Handtekening van
+Name, title and date ¦ Naam, functie en datum
+agreement between ¦ overeenkomst tussen
+Provider ¦ Dienstverlener
+The agreement ¦ De overeenkomst
+Response times ¦ Reactietijden
+Terms ¦ Voorwaarden
+Respond within ¦ Reactie binnen
+Resolve within ¦ Oplossing binnen
+No set time ¦ Geen vaste tijd
+It renews itself for another {1} ¦ Het contract wordt automatisch verlengd met {1}
+unless notice is given at least {1} days before it ends. ¦ tenzij het minimaal {1} dagen voor het einde wordt opgezegd.
+It ends on its last day unless it is renewed. ¦ Het contract eindigt op de laatste dag, tenzij het wordt verlengd.
+{1} days ¦ {1} dagen
+Unlimited hours ¦ Onbeperkte uren
+an hour ¦ per uur
+an hour after hours ¦ per uur buiten kantooruren
+before it ends, in writing ¦ voor het einde, schriftelijk
+Unlimited support hours each month during business hours ( ¦ Onbeperkt supporturen per maand tijdens kantooruren (
+) - time worked outside them is billed at the after-hours rate ¦ ) - werk daarbuiten wordt berekend tegen het tarief buiten kantooruren
+Unlimited support hours each month ¦ Onbeperkt supporturen per maand
+of support each month, used for that month only ¦ support per maand, alleen te gebruiken in die maand
+Invoices are due on receipt ¦ Facturen zijn direct te betalen
+Invoices are due ¦ Facturen zijn te betalen binnen
+days after they are issued ({1}) ¦ dagen na factuurdatum ({1})
+Due on receipt ¦ Direct te betalen
+Net {1} ¦ {1} dagen

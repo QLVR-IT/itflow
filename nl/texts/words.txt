@@ -1,0 +1,344 @@
+## client/asset.php
+Devices ¦ Apparaten
+Kind ¦ Soort
+Make and model ¦ Merk en model
+Serial number ¦ Serienummer
+Operating system ¦ Besturingssysteem
+Used by ¦ Gebruikt door
+Location ¦ Locatie
+Purchased ¦ Aangeschaft
+Warranty ¦ Garantie
+## client/contact.php
+Email ¦ E-mail
+Phone ¦ Telefoon
+Mobile ¦ Mobiel
+Title ¦ Functie
+Department ¦ Afdeling
+Works at ¦ Werkt bij
+Roles ¦ Rollen
+## client/contacts.php
+by ¦ door
+## client/contract.php
+Type ¦ Soort
+Term ¦ Looptijd
+from ¦ vanaf
+Renews ¦ Verlengt op
+Ends ¦ Eindigt op
+Notice ¦ Opzegtermijn
+Support hours ¦ Supporturen
+Prepaid hours ¦ Vooruitbetaalde uren
+## client/contracts.php
+from ¦ vanaf
+Renews ¦ Verlengt op
+Ends ¦ Eindigt op
+## client/functions.php
+overdue ¦ te laat
+Closed ¦ Gesloten
+Primary ¦ Hoofdcontact
+Billing ¦ Facturatie
+Technical ¦ Techniek
+Computers ¦ Computers
+Servers ¦ Servers
+Network ¦ Netwerk
+Power ¦ Stroom
+## client/index.php
+Renewal ¦ Verlenging
+Renewals ¦ Verlengingen
+Domain ¦ Domein
+Certificate ¦ Certificaat
+License ¦ Licentie
+Warranty ¦ Garantie
+expired ¦ verlopen
+renews ¦ verlengt
+Tickets ¦ Tickets
+## client/invoice.php
+Dated ¦ Datum
+On ¦ Op
+invoice ¦ factuur
+invoices ¦ facturen
+## client/join.php
+Join ¦ Aanmelden
+## client/licenses.php
+of ¦ van
+## client/login_reset.php
+minutes. ¦ minuten.
+## client/pay.php
+invoice ¦ factuur
+invoices ¦ facturen
+Due ¦ Vervalt
+## client/payments.php
+Invoice ¦ Factuur
+invoices: ¦ facturen:
+## client/post.php
+Saved ¦ Opgeslagen:
+Added ¦ Toegevoegd:
+Invited ¦ Uitgenodigd:
+people ¦ personen
+Document ¦ Document
+saved ¦ opgeslagen
+uploaded ¦ geüpload
+Sent ¦ Verstuurd
+## client/profile.php
+Name ¦ Naam
+Email ¦ E-mail
+Title ¦ Functie
+Department ¦ Afdeling
+Location ¦ Locatie
+Company ¦ Bedrijf
+Roles ¦ Rollen
+On ¦ Aan
+Off ¦ Uit
+Set ¦ Ingesteld
+Contact ¦ Contact
+## client/quote.php
+Dated ¦ Datum
+by ¦ door
+left ¦ over
+## client/recurring_invoice.php
+(expired) ¦ (verlopen)
+is ¦ is
+it ¦ deze
+them ¦ ze
+## client/saved_payment_methods.php
+invoice ¦ factuur
+invoices ¦ facturen
+it ¦ deze
+them ¦ ze
+## client/search.php
+and ¦ en
+Updated ¦ Bijgewerkt
+tickets ¦ tickets
+documents ¦ documenten
+## client/statement.php
+day ¦ dag
+days ¦ dagen
+## client/ticket.php
+You ¦ U
+Request ¦ Aanvraag
+Good ¦ Goed
+## client/tickets.php
+Closed ¦ Gesloten
+Updated ¦ Bijgewerkt
+## client/unpaid_invoices.php
+invoice ¦ factuur
+invoices ¦ facturen
+Expires ¦ Verloopt
+Pay ¦ Betaal
+## guest/guest_card_update.php
+or ¦ of
+## guest/guest_approve_ticket_task.php
+Declined ¦ Afgewezen
+## guest/guest_download_file.php
+time ¦ keer
+times ¦ keer
+## guest/guest_pay_setup_stripe_customer.php
+Error. ¦ Fout.
+## guest/guest_view_contract.php
+Contract: ¦ Contract:
+## guest/guest_view_quote.php
+left ¦ over
+## guest/guest_view_ticket.php
+Onsite ¦ Op locatie
+## guest/share_ajax.php
+time ¦ keer
+times ¦ keer
+before ¦ voor
+try ¦ poging
+tries ¦ pogingen
+## guest/unsubscribe.php
+Unsubscribed. ¦ Afgemeld.
+## functions/email.php
+Hello ¦ Beste
+Hello, ¦ Beste lezer,
+earlier ¦ eerder
+message ¦ bericht
+messages ¦ berichten
+## functions/billing_email.php
+Invoice ¦ Factuur
+For ¦ Voor
+Issued ¦ Factuurdatum
+Due ¦ Vervaldatum
+Total ¦ Totaal
+Paid ¦ Betaald
+Balance ¦ Saldo
+Balance due ¦ Openstaand bedrag
+Autopay ¦ Automatisch betalen
+Paid automatically ¦ Automatisch betaald
+Quote ¦ Offerte
+Date ¦ Datum
+Valid until ¦ Geldig tot
+Up front ¦ Vooraf
+Recurring invoice ¦ Terugkerende factuur
+Each ¦ Per
+Card ¦ Kaart
+Card fee ¦ Kaartkosten
+Next invoice ¦ Volgende factuur
+with ¦ bij
+Amount paid ¦ Betaald bedrag
+Method ¦ Betaalmethode
+Reference ¦ Referentie
+Still to pay ¦ Nog te betalen
+invoices ¦ facturen
+Applied ¦ Verwerkt
+ending ¦ eindigend op
+Expires ¦ Verloopt
+your ¦ uw
+Pays ¦ Betaalt
+each ¦ per
+New card ¦ Nieuwe kaart
+In place of ¦ In plaats van
+pays ¦ betaalt
+with. ¦ .
+it. ¦ .
+Statement date ¦ Datum overzicht
+Period ¦ Periode
+Open invoices ¦ Open facturen
+Overdue ¦ Te laat
+Total due ¦ Totaal te betalen
+Invoices past due ¦ Facturen over de vervaldatum
+Oldest ¦ Oudste
+Past due ¦ Over de vervaldatum
+Not yet due ¦ Nog niet vervallen
+Total owed ¦ Totaal openstaand
+Online ¦ Online
+to ¦ t/m
+## functions/portal.php
+Sign in as ¦ Inloggen als
+Account ¦ Account
+## functions/portal_invite.php
+Signing up as ¦ Aanmelden als
+Invited ¦ Uitgenodigd
+Who ¦ Wie
+Email ¦ E-mail
+## functions/share.php
+Link works ¦ Link werkt
+What ¦ Wat
+today ¦ vandaag
+tomorrow ¦ morgen
+at ¦ om
+minutes. ¦ minuten.
+## functions/contract_signature.php @contractSignatureRequestEmail @contractSignatureSignedEmail
+Contract ¦ Contract
+Term ¦ Looptijd
+For ¦ Voor
+from ¦ vanaf
+Sent by ¦ Verstuurd door
+Signed for ¦ Ondertekend namens
+Signed for {1} ¦ Ondertekend namens {1}
+on ¦ op
+
+## functions/ticket.php @ticketEmailContent @ticketEmailSla @ticketEmailHistory @ticketMailColleaguesNew @ticketMailTaskApproval @ticketMailClosedReply
+We will respond ¦ Wij reageren
+within ¦ binnen
+Priority ¦ Prioriteit
+Ticket ¦ Ticket
+Resolved ¦ Opgelost
+Closed ¦ Gesloten
+When ¦ Wanneer
+Where ¦ Waar
+Was ¦ Was
+Onsite ¦ Op locatie
+Remote ¦ Op afstand
+Assigned to ¦ Toegewezen aan
+Raised by ¦ Aangemaakt door
+Task ¦ Taak
+Client ¦ Klant
+Us ¦ Ons
+We ¦ Wij
+Subject ¦ Onderwerp
+Email us ¦ Mail ons
+Status ¦ Status
+Assigned to ¦ Toegewezen aan
+## functions/ticket.php @ticketAgentEmailContent
+Client ¦ Klant
+Ticket ¦ Ticket
+Priority ¦ Prioriteit
+Status ¦ Status
+Subject ¦ Onderwerp
+When ¦ Wanneer
+Where ¦ Waar
+Onsite ¦ Op locatie
+Remote ¦ Op afstand
+They ¦ Zij
+wrote ¦ schreef
+Someone ¦ Iemand
+Helping ¦ Helpen
+Lead ¦ Hoofdbehandelaar
+Assigned ¦ Toegewezen
+Nobody ¦ Niemand
+Vendor ¦ Leverancier
+Their ticket ¦ Ticket leverancier
+Waiting since ¦ Wacht sinds
+Due ¦ Vervalt
+## includes/billing_paper.php
+Invoice ¦ Factuur
+Quote ¦ Offerte
+Paid ¦ Betaald
+Cancelled ¦ Geannuleerd
+Accepted ¦ Geaccepteerd
+Declined ¦ Afgewezen
+Invoice date ¦ Factuurdatum
+Due ¦ Vervaldatum
+Quote date ¦ Offertedatum
+Valid until ¦ Geldig tot
+Billed ¦ Facturering
+Next invoice ¦ Volgende factuur
+Balance ¦ Openstaand
+Total ¦ Totaal
+## functions/billing_pdf.php @billingPdfRender @billingStatementPdfRender
+Invoice ¦ Factuur
+Quote ¦ Offerte
+Date ¦ Datum
+Invoice date ¦ Factuurdatum
+Due ¦ Vervaldatum
+Quote date ¦ Offertedatum
+Valid until ¦ Geldig tot
+Billed ¦ Facturering
+Next invoice ¦ Volgende factuur
+Balance ¦ Openstaand
+Each ¦ Per
+PAID ¦ BETAALD
+CANCELLED ¦ GEANNULEERD
+ACCEPTED ¦ GEACCEPTEERD
+DECLINED ¦ AFGEWEZEN
+For ¦ Voor
+Serial ¦ Serienummer
+Serials ¦ Serienummers
+Notes ¦ Opmerkingen
+Total ¦ Totaal
+## functions/billing_pdf.php @Footer
+Page ¦ Pagina
+of ¦ van
+## functions/ticket.php @ticketMailHistory @ticketEmailHistory
+the request ¦ de aanvraag
+internal note ¦ interne notitie
+from the vendor ¦ van de leverancier
+to the vendor ¦ aan de leverancier
+## functions/billing_email.php @billingStatementPeriod
+to ¦ t/m
+up to ¦ t/m
+## functions/billing_email.php
+Client ¦ Klant
+Accepted ¦ Geaccepteerd
+it. ¦ .
+## functions/share.php @shareEmailLink
+For ¦ Voor
+today ¦ vandaag
+## login.php
+or ¦ of
+## client/profile.php
+Job title ¦ Functie
+Works at ¦ Werkt bij
+Change ¦ Wijzigen
+## client/functions.php
+Devices ¦ Apparaten
+Help ¦ Hulp
+## client/assets.php
+Devices ¦ Apparaten
+Warranty ¦ Garantie
+## client/kb.php
+Help ¦ Hulp
+## client/search.php
+Help ¦ Hulp
+## includes/billing_paper.php
+For ¦ Voor
