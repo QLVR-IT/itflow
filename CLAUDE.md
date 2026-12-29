@@ -67,7 +67,7 @@ tools/build.sh /tmp/itflow /tmp/out
 tests/run.sh /tmp/out/en /tmp/out/nl
 ```
 
-- Met `KEEP=/tmp/paginas` voor `tests/run.sh` bewaar je de uitvoer van de portaaltest, om na te kijken.
+- Met `KEEP=/tmp/paginas` voor `tests/run.sh` bewaar je de pdf's uit de portaaltest, om na te kijken.
 - Bekijk gewijzigde pagina's en pdf's ook zelf. De tests zien of iets werkt, niet of het goed leest of past.
 - Niet getest: online betalen via Stripe en het echt versturen van mail. Meld dat als een wijziging daaraan raakt.
 
