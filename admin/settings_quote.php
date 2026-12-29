@@ -1,0 +1,48 @@
+<?php
+
+/*
+ * Admin > Settings > Billing > Quotes - how quotes are numbered, the footer under each
+ * one, and how a line's price comes from its cost (functions/quote_pricing.php).
+ * Who hears when a client accepts or declines one online is Invoices and
+ * Billing's billing notices address. Saved by
+ * edit_quote_settings (admin/post/settings_quote.php).
+ */
+
+require_once "includes/inc_all_admin.php";
+
+echo settingsPageStart('quote');
+
+?>
+
+<form action="post.php" method="post" autocomplete="off" data-settings-form>
+    <input type="hidden" name="csrf_token" value="<?= $_SESSION['csrf_token'] ?>">
+
+    <div class="card itflow-settings-card">
+        <div class="card-body">
+
+            <?= settingsSectionStart('numbering', 'Numbering', 'Each quote gets the next number, after its prefix.') ?>
+                <?= settingsNumberingFields('quote', $config_quote_prefix, $config_quote_next_number) ?>
+            <?= settingsSectionEnd() ?>
+
+            <?= settingsSectionStart('footer', 'Footer', 'Under every quote - on the page, the PDF and the client portal. Terms, how long a quote holds, what happens on accepting it.') ?>
+                <?= settingsTextarea('config_quote_footer', $config_quote_footer, ['rows' => 5, 'maxlength' => 65000, 'help' => 'Plain text - each new line is kept.']) ?>
+            <?= settingsSectionEnd() ?>
+
+
+            <?php if (quotePricingReady()) {
+                $pricing = quotePricingSettings(); ?>
+                <?= settingsSectionStart('pricing', 'Pricing', 'A quote line can carry what it costs you, and its price can come from that cost - a markup or a margin. Only agents see the cost, in a line\'s Edit window and the quote\'s Margin - never the PDF, the guest link or the portal.') ?>
+                    <?= settingsSelect('config_quote_price_method', $pricing['method'], ['markup' => 'Markup - a % added to the cost', 'margin' => 'Margin - a % of the price'], ['icon' => 'fa-calculator',
+                        'help' => 'What a line is priced by when a cost is typed in. Markup 25% on a cost of 80.00 is 100.00; margin 25% on 80.00 is 106.67.']) ?>
+                    <?= settingsInput('config_quote_price_percent', quotePricePercentText($pricing['percent']), ['icon' => 'fa-percent', 'inputmode' => 'decimal', 'maxlength' => 8,
+                        'help' => 'The % a line starts with. A line\'s Edit window has buttons for ' . implode(', ', array_map('quotePricePercentText', QUOTE_PRICE_PRESETS)) . '%.']) ?>
+                <?= settingsSectionEnd() ?>
+            <?php } ?>
+
+            <?= settingsSaveBar('edit_quote_settings') ?>
+        </div>
+    </div>
+</form>
+
+<?php
+require_once "../includes/footer.php";
